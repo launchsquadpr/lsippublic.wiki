@@ -15,6 +15,8 @@ Welcome to the LaunchSquad Intelligence Platform (LS/IP) wiki! Check out the inf
 # FAQs
 - How does the LS/IP compare to Trendkite/Meltwater/AirPR?
 - What do all the LS/IP metrics mean?
+- Why can't we track old coverage?
+- How do I add print pieces to the LS/IP?
 
 # Backend Guides For Adam
 - Adding a New Team
