@@ -11,6 +11,7 @@ Welcome to the LaunchSquad Intelligence Platform (LS/IP) wiki! Check out the inf
 - Using Advanced Search
 - Exporting Coverage
 - Creating Reports (email, pdf, and copying images)
+- Feature Guides (**include links to gifs + videos from announcements folder**)
 
 # FAQs
 - How does the LS/IP compare to Trendkite/Meltwater/AirPR?
