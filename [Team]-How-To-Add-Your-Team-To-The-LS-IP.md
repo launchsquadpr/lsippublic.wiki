@@ -105,5 +105,5 @@ Once you've submitted the information through the form, message Adam to let him 
 Adam now has everything needed to add your team to the LS/IP and it typically takes 1-2 days turnaround to get them setup and ready to go.
 
 In the meantime you can begin working on next steps to further improve your team's LS/IP use:
-- Getting Google Analytics Access From the Client
+- [Getting Google Analytics Access From the Client](https://github.com/launchsquadpr/lsippublic/wiki/%5BClient%5D-Getting-Google-Analytics-Access-From-the-Client)
 - Setting Up Competitor Tracking
