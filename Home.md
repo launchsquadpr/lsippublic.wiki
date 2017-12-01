@@ -4,7 +4,15 @@
 
 Welcome to the LaunchSquad Intelligence Platform (LS/IP) wiki! Here you can find onboarding guides, FAQs, and documentation resources to give to clients.
 
-Check out the sidebar to navigate to the pages and areas you need.
+Check out the sidebar or table below to navigate to the pages and areas you need.
+
+| Page | Content |
+| --- | --- |
+| [Team Guides](https://github.com/launchsquadpr/lsippublic/wiki/Team-Guides) | Contains walkthrough onboarding guides for adding a new team to the LS/IP, adding competitor tracking, and an LS/IP overview guide for new hires |
+| LS/IP + Clients | Client introduction talking points, how to ask the client for Google Analytics access, and how client handoff guide | 
+| Feature Demonstrations | Includes gifs, videos, and step-by-step walkthrough for using common features of the LS/IP like competitor tracking, Google News sweep, exporting coverage, creating reports, etc. |
+| FAQs | Answers frequently asked questions such as what all the metrics mean, comparisons to Trendkite/Meltwater, and many more |
+| Admin | This is for Adam only |
 
 If you have any questions, please feel free to reach out to the LS/IP contact in your office:
 
