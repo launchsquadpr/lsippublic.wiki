@@ -22,6 +22,10 @@ During the onboarding process the team should have duplicated their existing tra
     - `audienceRelevance` (this is publication tier. The options are [3,2,1] with 3 being primary tier)
     - `mentionLength` (The options are 3 = Feature, 2 = Paragraphs(s), 1 = Sentence)
     - `tone` (The options are 1.1 = Positive, 1 = Neutral, 0.9 = Negative)
+4. If the team has custom metrics tracked in their sheet you'll need to
+    - Change the column header to the `modelName` you provided for that custom metric when submitting the team's form
+    - Change each answer to one of the answers you provided when submitting the team form. Spacing and capitalization matter when matching these answers so make sure it's exactly like how it is in the database
+    - If they provided multiple answers for a row, separate them with a semi-colon (e.g. if they had a `publicationType` custom metric and one row had multiple answers, you'd combine them like `Tech; Business; Trade`)
 4. Make sure there's a `formSelect` column and there's an entry for *every* row
 5. Use the Find & Replace feature to remove any UTM codes (`?`) and tracker IDs (`#`) from the URLs column
 6. Remove any blank rows and rows with a blank URL from the sheet
@@ -37,3 +41,17 @@ During the onboarding process the team should have duplicated their existing tra
 7. Open the file `importCoverage2.js`
 8. In that file, change the `teamName` variable on `Line 26`
 9. Change any custom headers the team may have on `Line 25`. The capitalization must match exactly how its model name is in the database and what you set its header to in their coverage tracker
+
+# Run Scripts
+### runOnceAtStart()
+- Go to Lines 28 & 29 in the `importCoverage2.js` file
+- Comment out `mainImportFunction()` and uncomment `runOnceAtStart()`
+- In the terminal type `node importCoverage2.js` and press Enter
+  - This will run the `runOnceAtStart()` function. It should generate `success.json` and `toImport.json` files in the "importing" folder and will say "Finished the runOnceAtStart() Function" in the console when it's done
+  - When it's done you can press `Control+C` in the terminal to kill the process
+
+### mainImportFunction()
+- Now go back and comment out `runOnceAtStart()` and uncomment `mainImportFunction()` so it's what will run this time
+- The `mainImportFunction()` runs in batches of 50 articles so that way you don't potentially run into API limits. If a team has hundreds of pieces of coverage I'll sometimes wait 15 min in between a couple batches and do something else so that way you don't hit those limits
+- Once you've uncommented `mainImportFunction()` type and run `node importCoverage2.js` in the terminal until you've gone through each piece of coverage from their tracker
+- It will automatically store completed rows in that `success.json` file so you don't need to keep track of that. Just keep running it in batches until it says there's 0 left to complete.
