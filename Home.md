@@ -1,4 +1,18 @@
-Welcome to the LaunchSquad Intelligence Platform (LS/IP) wiki! Check out the information below and reach out to Adam ([aseverance@launchsquad.com](mailto:aseverance@launchsquad.com)) with any questions.
+<p align="center">
+<img src="https://cl.ly/070f0d2p330A/LSIP%20New%20Biz%20Mockup_2.png" width="500">
+</p>
+
+Welcome to the LaunchSquad Intelligence Platform (LS/IP) wiki! Here you can find onboarding guides, FAQs, and documentation resources to give to clients.
+
+Check out the sidebar to navigate to the pages and areas you need.
+
+If you have any questions, please feel free to reach out to the LS/IP contact in your office:
+
+- **Boston**: Adam Severance ([aseverance@launchsquad.com](mailto:aseverance@launchsquad.com))
+- **New York**: Sarah Borton ([sborton@launchsquad.com](mailto:sborton@launchsquad.com)) & Julia Queller ([jqueller@launchsquad.com](mailto:jqueller@launchsquad.com))
+- **San Francisco**: Amanda Molaro ([amolaro@launchsquad.com](mailto:amolaro@launchsquad.com)) & Dana Jacobs ([djacobs@launchsquad.com](mailto:djacobs@launchsquad.com))
+
+---
 
 # Guides
 - How To Add Your Team to the LS/IP
