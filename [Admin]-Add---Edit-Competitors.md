@@ -15,5 +15,6 @@
 | Site Domains | Like 99% of competitors will only have one domain, but some are weird and have multiple sites that might get linked back to. These don't include the `www.` or `http` (e.g. "kibocommerce.com") |
 | Google Query | Just copy/paste whatever query best matches this competitor's results from Google |
 | [Aylien News API Query](https://newsapi.aylien.com/demo) | I usually make the Aylien News API slightly more restrictive than the Google Query b/c it's way worse at understanding content (so it pulls more irrelevant results), and we also get charged for each result it returns |
-| Twitter Username | Capitalization matters. You also **don't** want the @ in the beginning, just the username itself (e.g. "KiboCommerce")
+| Twitter Username | Capitalization matters. You also **don't** want the @ in the beginning, just the username itself (e.g. "KiboCommerce"). If they don't have a Twitter you can leave this blank. |
+| Facebook Page Name | Capitalization matters here too. Facebook is tricky because sometimes competitors haven't setup their Facebook Page properly so it includes both their name *and* the page's ID, like here [https://www.facebook.com/OroCommerce-333319140210515/](https://www.facebook.com/OroCommerce-333319140210515/). In those instances you would use the ID (333319140210515) as what you paste into the LS/IP Form. In most cases (https://www.facebook.com/kibocommerce/) you would just use the page name (e.g. "kibocommerce") |
 
