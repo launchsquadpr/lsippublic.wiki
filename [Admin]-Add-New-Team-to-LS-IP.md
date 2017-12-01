@@ -23,7 +23,18 @@ Here's a rundown of what each of the metrics mean in each section...
 - **LaunchSquad Team Email:** The team's Gmail alias
 - **Logo Hex Color:** Use a color picker and select the client's main color. I typically pull their main or accent color from their logo. If there's no good one there I'll check out their website and see which accent color they used on their buttons or to highlight links when you hover over them.
 - **Google Query:** [Click here](https://www.google.com/search?q=placeholder&tbm=nws&source=lnt&tbs=sbd:1&sa=X&ved=0ahUKEwjql7r61OfXAhVRyWMKHYCZBQQQpwUIHQ&biw=1276&bih=680&dpr=2) to open a Google News search page and test out a Google Search for this client. The query you provide here will be what is the default when the team does a Bookmarks Google News Sweep. You can use all the `""`, `AND`, `OR` stuff you'd use in a normal Google Search
+- **Regular & Square Logo:** Download the logos from the Google Sheets links and then re-upload here
+- **Team Tags:** These aren't really used anywhere so don't stress about them. I'd add in a few general ones, but teams typically add like a thousand super specific ones that aren't useful
+- **Team Search Names:** Make sure you're using the smallest possible match name here. This match name is what's used when it tries to scan through the text of the article and it loops through the article text for *every* name you put in here. So if you put in "Amazon" and "Amazon Music" it would give double matches because "Amazon" would be found inside the search for "Amazon Music" as well. The main reason we have this option is for team's that could be referred to in multiple ways (e.g. 1-800-Flowers, 1 800 Flowers, 1800Flowers). Capitalization doesn't matter here but spacing does
 
-- Some people don't include a square logo for their team. I then have to go and download from the team's Twitter account. If they don't have a Twitter or a square logo anywhere, just duplicate the downloaded regular logo and crop it to a square.
-- The team tags don't really matter so don't feel like you have to enter all of them
-- People typically enter their Custom Metrics in the wrong format and duplicate metrics we already track. If they include a custom metric like "Feature vs. Mention" you should ignore it since we already track that with the default qualitative metrics
+## Custom Team Questions
+People don't read the onboarding form correctly so their custom questions are typically in the wrong format so you may have to parse out the answers.
+
+The main thing to watch for here is to not let in custom questions that are already tracked via our default qualitative metrics. So if they enter a custom metric that's like "Feature vs. Mention" you can ignore that one since it's already tracked via our "Mention Length" metric.
+
+When you click "Add Question" here are the metrics:
+
+- **Question Text:** Can have any spacing, capitalization, etc. here; this is what the end user will see (e.g. "Driven vs. Organic"). I try to keep these from getting *too* long here because remember they'll show up as labels in the charts and can mess up text wrapping and stuff
+- **Model Name:** This is the question's ID within the database and similar to `teamName` above it must be camel-cased, unique (to this team), and have no special characters (e.g. "drivenOrganic").
+- **Include For Competitors:** Flip the toggle if the team wants this question displayed in their competitor queue as well
+- **Add Answers:** Add whatever answers they provided. Make sure the capitalization and spacing looks nice since these will be displayed as labels in charts as well.
