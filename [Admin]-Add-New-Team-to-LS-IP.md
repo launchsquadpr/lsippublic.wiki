@@ -18,7 +18,7 @@ Here's a rundown of what each of the metrics mean in each section...
 ## Basic Team Info
 - **Display Name:** How the team's name should be displayed within the LS/IP. This can include spaces and formatting and stuff (e.g. "Society of Grownups")
 - **Key Name:** This is essentially the team ID. It can't be changed later and it can't be a duplicate of one already in the LS/IP. It should be camel-cased, no spaces, and no special characters. It can also be a slightly shortened version of the Display Name (e.g. "sog" for "Society of Grownups")
-- **Team Domain:** The client's website domain. This is used to automatically map client signups to the correct team. Teams can currently only have one domain. Don't include the `www.` or `http` parts. It should be something like `corvil.com`,'americangiant.com`
+- **Team Domain:** The client's website domain. This is used to automatically map client signups to the correct team. Teams can currently only have one domain. Don't include the `www.` or `http` parts. It should be something like `corvil.com`,`americangiant.com`
 - **Client Email Template:** This is typically (*but not always*) the same as the team domain above but sometimes clients have a different email format so double check with the LS team. This should be something like "@corvil.com"
 - **LaunchSquad Team Email:** The team's Gmail alias
 - **Logo Hex Color:** Use a color picker and select the client's main color. I typically pull their main or accent color from their logo. If there's no good one there I'll check out their website and see which accent color they used on their buttons or to highlight links when you hover over them.
