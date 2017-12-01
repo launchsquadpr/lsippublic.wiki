@@ -2,7 +2,7 @@ The three main parts of adding a new team to the LS/IP are:
 
 1. [Enter data from spreadsheet responses](#enter-data-from-spreadsheet-responses)
 2. [Import coverage](#import-coverage)
-3. Add competitors
+3. [Add / Edit competitors](#add--edit-competitors)
 
 Check out the sections below for information on each part. Note that not all teams require all parts.
 
@@ -74,3 +74,8 @@ If a team doesn't include any publications for a specific tier just make up some
 
 # Import Coverage
 This was getting super long so I split out Import Coverage into a separate page. [Importing Coverage Page](https://github.com/launchsquadpr/lsippublic/wiki/%5BAdmin%5D-Import-Team-Coverage)
+
+---
+
+# Add / Edit Competitors
+This also got its own separate page. [Add / Edit Competitors](https://github.com/launchsquadpr/lsippublic/wiki/%5BAdmin%5D-Add---Edit-Competitors)
