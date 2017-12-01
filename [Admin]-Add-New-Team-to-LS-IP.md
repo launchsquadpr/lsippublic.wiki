@@ -69,3 +69,8 @@ If a team doesn't include any publications for a specific tier just make up some
 - This is where you add members of the LaunchSqaud team so that this new team you're adding automatically shows up on their homepage.
 - To find who's on the team I create an event in Google Calendar and add the team's alias as a guest. Once you've added them as a guest you can click the dropdown arrow by the name to see all members of that alias. **You don't actually have to send the event invite**, you just need to be at the screen to add guests
 - If someone on the team doesn't have an account, don't add their email in the Select Team Members section. But I'll typically call that out in the email to the team saying something like "Hey it's super quick to create an account and view your new team, you don't even need a username or password".
+
+--- 
+
+# Import Coverage
+This was getting super long so I split out Import Coverage into a separate page. [[Importing Coverage Page|[Admin] Import Coverage]]
