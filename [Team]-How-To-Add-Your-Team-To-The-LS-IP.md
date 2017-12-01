@@ -8,9 +8,9 @@ If you have any questions during the process please reach out to [Adam Severance
 1. [Get API Keys](#get-api-keys)
 2. [Decide on Publication Tiers](#decide-on-publication-tiers)
 3. [Decide on Custom Metrics](#decide-on-custom-metrics)
-4. Prepare Your Existing Coverage Tracker
-5. Submit
-6. Next Steps
+4. [Prepare Your Existing Coverage Tracker](#prepare-your-existing-coverage-tracker-for-import)
+5. [Submit](#submit)
+6. [Next Steps](#next-steps)
 
 ---
 
@@ -74,3 +74,36 @@ You can add however many custom metrics you would like. Below are some of the mo
 - Subject of Article
 - Customer
 - Launch Name
+
+# Prepare Your Existing Coverage Tracker For Import
+If you're adding a new LaunchSquad team and they don't have an existing tracker you can skip this step.
+
+Otherwise follow in the instructions below to get your team's tracker cleaned and ready to go:
+1. Go to your team's existing coverage tracker in Google Sheets
+2. Go to `File > Make a Copy...`
+3. Name it **`Your Team Name` LS/IP Coverage Import**
+4. Uncheck the box "Share it With the Same People" in case your old tracker was shared with the client
+5. Click **Ok** to create a duplicate
+6. In the newly opened duplicate click the **Share** button in the upper right and set it to "Anyone at launchsquad.com with the link **can edit**"
+7. Scroll through your coverage and delete any blank rows or articles without a URL
+8. Create a new column called `formSelect`. You must have an answer listed in this column for *every* row. Your options are:
+    - `article`
+    - `byline`
+    - `print`
+    - `broadcast`
+    - `podcast`
+    - `syndication`
+    - `pressRelease`
+9. Once you've filled in a `formSelect` answer for every row you're all done
+
+# Submit
+Once all the above steps are complete go to the [LS/IP Onboarding Form](https://docs.google.com/a/launchsquad.com/forms/d/e/1FAIpQLSfkgyyEn2-9M-DwwtteIZy38t08ssByIcJvcrgmKCCENdciIQ/viewform) and submit the information.
+
+Once you've submitted the information through the form, message Adam to let him know it's been completed.
+
+# Next Steps
+Adam now has everything needed to add your team to the LS/IP and it typically takes 1-2 days turnaround to get them setup and ready to go.
+
+In the meantime you can begin working on next steps to further improve your team's LS/IP use:
+- Getting Google Analytics Access From the Client
+- Setting Up Competitor Tracking
