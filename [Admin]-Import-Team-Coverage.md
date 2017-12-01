@@ -55,3 +55,6 @@ During the onboarding process the team should have duplicated their existing tra
 - The `mainImportFunction()` runs in batches of 50 articles so that way you don't potentially run into API limits. If a team has hundreds of pieces of coverage I'll sometimes wait 15 min in between a couple batches and do something else so that way you don't hit those limits
 - Once you've uncommented `mainImportFunction()` type and run `node importCoverage2.js` in the terminal until you've gone through each piece of coverage from their tracker
 - It will automatically store completed rows in that `success.json` file so you don't need to keep track of that. Just keep running it in batches until it says there's 0 left to complete.
+
+# Delete Completed Files
+- Once all coverage is imported you can delete the `.csv` and `.json` files created in the "importing" folder. This way they don't get input into Github and take up space
