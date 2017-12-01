@@ -6,8 +6,8 @@ If you have any questions during the process please reach out to [Adam Severance
 
 ### Steps
 1. [Get API Keys](#get-api-keys)
-2. Decide on Publication Tiers
-3. Decide on Custom Metrics
+2. [Decide on Publication Tiers](#decide-on-publication-tiers)
+3. [Decide on Custom Metrics](#decide-on-custom-metrics)
 4. Prepare Your Existing Coverage Tracker
 5. Submit
 6. Next Steps
@@ -38,3 +38,39 @@ If you have any questions during the process please reach out to [Adam Severance
 - Once it's been created, click on the "Keys and Access Tokens" tab
 - Grab the `Consumer Key (API Key)` and `Consumer Secret (API Secret)`. Make sure to note which is the key and which is the secret in whatever doc you're storing info in until submitting.
 ![](https://s3-us-west-2.amazonaws.com/notion-static/nqo52qKqSy0hiV5vk3Nv_Untitled)
+
+# Decide on Publication Tiers
+- Teams usually stress about this too much. **It should be really easy and take under <5 minutes**
+- You don't need to run publications by the client first, and you don't need to wait for everyone on the team to add publications or look over everything.
+- Just generate an initial list with 3-5 publications per tier and end there. Every time you submit a new article it will automatically save its tier if it's not in this initial list, so you'll be covered going forward as well.
+- You will need **THE DOMAINS** of your publications. That means **do not** include the `www.` or `http://` bits at the beginning of the URL and don't include the publication name
+- Below is an example of what it should look like
+
+| Primary Tier | Secondary Tier | Tertiary Tier |
+| --- | --- | --- |
+| nytimes.com | venturebeat.com | alleywatch.com |
+| bloomberg.com | entrepreneur.com | pymnts.com |
+| hbr.org | qz.com | siliconangle.com |
+| recode.net | | vator.tv |
+| | | slashgear.com |
+
+# Decide on Custom Metrics
+Here's what we track by default in the LS/IP:
+- Publication Tier
+- Mention Length
+- Tone
+- Link Back
+- Name in Title?
+
+But we also recommend adding your own custom metrics to track things more specific to your team. When adding a custom metric you should include:
+- **Name:** Ex: Publication Type
+- **Answers:** Ex: Tech, Business, Local, Trade
+- **Include For Competitors:** Ex: No (this is asking if you'd like to track this custom metric for all competitor coverage too)
+
+You can add however many custom metrics you would like. Below are some of the most popular and it's recommended you add at least one or two:
+- Driven vs. Organic
+- Publication Type
+- Spokesperson Quoted
+- Subject of Article
+- Customer
+- Launch Name
