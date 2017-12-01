@@ -1,6 +1,6 @@
 The three main parts of adding a new team to the LS/IP are:
 
-1. Enter data from spreadsheet responses
+1. [Enter data from spreadsheet responses](#enter-data-from-spreadsheet-responses)
 2. Import coverage
 3. Add competitors
 
