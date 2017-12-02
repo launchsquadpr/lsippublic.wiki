@@ -9,7 +9,8 @@ Check out the sidebar or table below to navigate to the pages and areas you need
 | Page | Content |
 | --- | --- |
 | [Team Guides](https://github.com/launchsquadpr/lsippublic/wiki/Team-Guides) | Contains walkthrough onboarding guides for adding a new team to the LS/IP, adding competitor tracking, and an LS/IP overview guide for new hires |
-| [Clients & New Biz](https://github.com/launchsquadpr/lsippublic/wiki/Clients-&-New-Biz) | Client introduction talking points, how to ask the client for Google Analytics access, and how client handoff guide | 
+| [Client Guides](https://github.com/launchsquadpr/lsippublic/wiki/Clients-&-New-Biz) | Client introduction talking points, how to ask the client for Google Analytics access, and how client handoff guide |
+| New Biz | Stuff for new biz pitches | 
 | Feature Demonstrations | Includes gifs, videos, and step-by-step walkthrough for using common features of the LS/IP like competitor tracking, Google News sweep, exporting coverage, creating reports, etc. |
 | FAQs | Answers frequently asked questions such as what all the metrics mean, comparisons to Trendkite/Meltwater, and many more |
 | Admin | This is for Adam only |
