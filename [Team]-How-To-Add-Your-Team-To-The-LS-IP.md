@@ -107,3 +107,4 @@ Adam now has everything needed to add your team to the LS/IP and it typically ta
 In the meantime you can begin working on next steps to further improve your team's LS/IP use:
 - [Getting Google Analytics Access From the Client](https://github.com/launchsquadpr/lsippublic/wiki/%5BClient%5D-Getting-Google-Analytics-Access-From-the-Client)
 - [Setting Up Competitor Tracking](https://github.com/launchsquadpr/lsippublic/wiki/%5BTeam%5D-How-To-Add-Competitor-Tracking-For-Your-Team)
+- Sharing LS/IP Access With The Client
