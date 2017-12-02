@@ -1,6 +1,7 @@
 - **[Home](https://github.com/launchsquadpr/lsippublic/wiki/Home)**
 - [Team Guides](https://github.com/launchsquadpr/lsippublic/wiki/Team-Guides)
-- [Clients & New Biz](https://github.com/launchsquadpr/lsippublic/wiki/Clients-&-New-Biz)
+- Client Guides
+- New Biz
 - Feature How-To's
 - FAQs
 - Admin
