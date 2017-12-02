@@ -1,4 +1,4 @@
-- How to ask for google analytics access
+- [How To Talk to the Client About Google Analytics Access](https://github.com/launchsquadpr/lsippublic/wiki/%5BClient%5D-Getting-Google-Analytics-Access-From-the-Client)
 - How to talk about the ls/ip in new biz meetings
 - Introducing LS/IP to clients
 - Client handoff PDF guide
