@@ -4,4 +4,4 @@
 - New Biz
 - Feature How-To's
 - FAQs
-- Admin
+- [Admin](https://github.com/launchsquadpr/lsippublic/wiki/Admin)
