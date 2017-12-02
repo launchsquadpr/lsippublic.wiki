@@ -1,6 +1,6 @@
 - **[Home](https://github.com/launchsquadpr/lsippublic/wiki/Home)**
 - [Team Guides](https://github.com/launchsquadpr/lsippublic/wiki/Team-Guides)
-- LS/IP + Clients
+- [LS/IP + Clients](https://github.com/launchsquadpr/lsippublic/wiki/The-LSIP--&-Clients)
 - Feature How-To's
 - FAQs
 - Admin
