@@ -1,3 +1,7 @@
+[Overview](#overview) | [Historical Coverage](#historical-coverage) | [Setup](#setup)
+
+---
+
 # Overview
 The LS/IP is designed to help with the collection, processing, and reporting of competitor coverage, but it is **not** a fully automated tracking system.
 
