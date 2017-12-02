@@ -13,7 +13,7 @@ Check out the sidebar or table below to navigate to the pages and areas you need
 | New Biz | Stuff for new biz pitches | 
 | Feature Demonstrations | Includes gifs, videos, and step-by-step walkthrough for using common features of the LS/IP like competitor tracking, Google News sweep, exporting coverage, creating reports, etc. |
 | FAQs | Answers frequently asked questions such as what all the metrics mean, comparisons to Trendkite/Meltwater, and many more |
-| Admin | This is for Adam only |
+| [Admin](https://github.com/launchsquadpr/lsippublic/wiki/Admin) | This is for Adam only |
 
 If you have any questions, please feel free to reach out to the LS/IP contact in your office:
 
