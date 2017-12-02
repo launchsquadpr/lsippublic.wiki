@@ -1,3 +1,4 @@
 - How to ask for google analytics access
 - How to talk about the ls/ip in new biz meetings
-- Client introduction document PDF
+- Introducing LS/IP to clients
+- Client handoff PDF guide
