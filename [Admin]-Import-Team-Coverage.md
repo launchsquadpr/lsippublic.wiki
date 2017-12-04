@@ -10,6 +10,7 @@ All that being said, if a team *needs* coverage imported, here's how.
 During the onboarding process the team should have duplicated their existing tracker, given you write access, and include the link in the onboarding form
 
 1. Sort the sheet by date in ascending order
+    - Check the first and last dates after sorting because a lot of times people will enter a date wrong (e.g. `11/13/2107`) and you'll notice the odd ones after sorting the sheet properly
 2. Set the formatting on the date column to `Format > Number > Date` so it looks something like `11/13/2017`
 3. Change each of the column headers to their proper names in the database. Spacing and capitalization matter here. The most common ones you'll use are
     - `date`
