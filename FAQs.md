@@ -1,3 +1,8 @@
+# FAQs
+- [How does the LS/IP compare to other tracking services (e.g. Trendkite, MeltWater, AirPR)?](#how-does-the-lsip-compare-to-other-tracking-services-eg-trendkite-meltwater-airpr)
+
+---
+
 ## How does the LS/IP compare to other tracking services (e.g. Trendkite, MeltWater, AirPR)?
 
 The biggest differentiator between the LS/IP and other tracking services is our focus on a human review and analysis layer.
@@ -22,6 +27,6 @@ Twitter limits their Search API to only returning results within the past 7 days
 While not always the case, we sometimes see older Google Analytics coverag have its metrics decided on sampled data as the timeframe includes too many visitors to return all results via the API.
 
 ## What Types of Coverage Can We Add?
+Stuff
 
-
-- What do all the metrics mean? (Qualitative, Social, Google Analytics, Custom)
+## What do all the metrics mean? (Qualitative, Social, Google Analytics, Custom)
