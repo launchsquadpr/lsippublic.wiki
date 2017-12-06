@@ -1,9 +1,11 @@
-# FAQs
 - [How does the LS/IP compare to other tracking services (e.g. Trendkite, MeltWater, AirPR)?](#how-does-the-lsip-compare-to-other-tracking-services-eg-trendkite-meltwater-airpr)
+- [Why Does Older or Imported Coverage Not Have All Metrics?](#why-does-older-or-imported-coverage-not-have-all-metrics)
+- [What Types of Coverage Can We Add?](#what-types-of-coverage-can-we-add)
+- [What Do All The LS/IP Metrics Mean?](#what-do-all-the-metrics-mean)
 
 ---
 
-## How does the LS/IP compare to other tracking services (e.g. Trendkite, MeltWater, AirPR)?
+# How does the LS/IP compare to other tracking services (e.g. Trendkite, MeltWater, AirPR)?
 
 The biggest differentiator between the LS/IP and other tracking services is our focus on a human review and analysis layer.
 
@@ -15,7 +17,9 @@ We designed the LS/IP specifically to make sure that a human has reviewed each p
 - **Additional Qualitative Data:** Because each piece is reviewed by a Launchsquad team member, we’re able to track additional information for each article that computers cannot. For example, we’re now able to monitor complex but extremely useful metrics such as tone, key message pullthrough, publication type, article classification, and audience relevance. Using these metrics gives our analysis a much deeper context than automated computer metrics alone could.
 - **Built To Be Flexible:** Other platforms were built as SaaS standalone products and as such there’s a certain rigidity to allow them to operate at scale and provide a similar experience across accounts. The LS/IP, however, was designed from the ground up to serve as a *complement* to LaunchSquad’s approach to PR and treat each client’s LS/IP account with the same amount of flexibility and customization we use for their PR team.
 
-## Why Does Older or Imported Coverage Not Have All Metrics?
+---
+
+# Why Does Older or Imported Coverage Not Have All Metrics?
 
 ### Qualitative Data
 Imported coverage likely does not have all available qualitative data (Publication Tier, Mention Length, Tone, etc.) because not all teams were tracking a standardized set of metrics before beginning their account with the LS/IP.
@@ -26,7 +30,12 @@ Twitter limits their Search API to only returning results within the past 7 days
 ### Google Analytics Data
 While not always the case, we sometimes see older Google Analytics coverag have its metrics decided on sampled data as the timeframe includes too many visitors to return all results via the API.
 
-## What Types of Coverage Can We Add?
+---
+
+# What Types of Coverage Can We Add?
 Stuff
 
-## What do all the metrics mean? (Qualitative, Social, Google Analytics, Custom)
+---
+
+# What do all the metrics mean? 
+(Qualitative, Social, Google Analytics, Custom)
