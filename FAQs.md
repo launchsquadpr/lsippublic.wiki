@@ -1,4 +1,27 @@
-- How does the LS/IP compare to Trendkite/Meltwater/AirPR?
-- What do all the LS/IP metrics mean?
-- Why can't we track old coverage?
-- How do I add print pieces to the LS/IP?
+## How does the LS/IP compare to other tracking services (e.g. Trendkite, MeltWater, AirPR)?
+
+The biggest differentiator between the LS/IP and other tracking services is our focus on a human review and analysis layer.
+
+Competing platforms were designed to operate as standalone services at scale, which means by necessity they must pass many features over to automation. Whether it is news scraping, competitor analysis, publication classification, or article performance, all are done automatically with no human review.
+
+We designed the LS/IP specifically to make sure that a human has reviewed each piece of coverage or data before it enters into the platform. This allows us several big advantages:
+
+- **Ensure Accuracy and Completeness for Client + Competitor Coverage:** Competing services have a set number of news sites they scrape information from and pull results purely based on boolean search terms. This leads to both inaccurate results (imagine how many articles include the word “endgame” but aren’t about the cybersecurity company) *and* missing coverage as it may not be on one of their scraping sites. With the LS/IP we monitor across Google, Bing, Talkwalker, social media, broadcast hits, podcasts, press releases, syndications, and print pieces to ensure we retrieve every piece of relevant client information.
+- **Additional Qualitative Data:** Because each piece is reviewed by a Launchsquad team member, we’re able to track additional information for each article that computers cannot. For example, we’re now able to monitor complex but extremely useful metrics such as tone, key message pullthrough, publication type, article classification, and audience relevance. Using these metrics gives our analysis a much deeper context than automated computer metrics alone could.
+- **Built To Be Flexible:** Other platforms were built as SaaS standalone products and as such there’s a certain rigidity to allow them to operate at scale and provide a similar experience across accounts. The LS/IP, however, was designed from the ground up to serve as a *complement* to LaunchSquad’s approach to PR and treat each client’s LS/IP account with the same amount of flexibility and customization we use for their PR team.
+
+## Why Does Older or Imported Coverage Not Have All Metrics?
+
+### Qualitative Data
+Imported coverage likely does not have all available qualitative data (Publication Tier, Mention Length, Tone, etc.) because not all teams were tracking a standardized set of metrics before beginning their account with the LS/IP.
+
+### Social Data
+Twitter limits their Search API to only returning results within the past 7 days. This works for newly input coverage as we store the most recent tweet ID for each article on an ongoing basis to page through results, but for older coverage we are unable to see any Twitter shares due to Twitter’s limitations.
+
+### Google Analytics Data
+While not always the case, we sometimes see older Google Analytics coverag have its metrics decided on sampled data as the timeframe includes too many visitors to return all results via the API.
+
+## What Types of Coverage Can We Add?
+
+
+- What do all the metrics mean? (Qualitative, Social, Google Analytics, Custom)
