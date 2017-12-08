@@ -2,6 +2,7 @@
 - [Command Line Tools](#command-line-tools)
 - [Node.js](#nodejs)
 - [Visual Studio Code](#visual-studio-code)
+- [ESLint](#eslint)
 
 ---
 
@@ -28,12 +29,55 @@ $ node -v
 v8.9.3 (or at least this was the version on 12/8/17)
 ```
 
-# Visual Studio Code
+# Git
+Git is a version control system and is what stuff like Github is built on
 
-- VSCode
-  - Sync
-- ESLint
-- Github
-- SourceTree
-- Node
-- Nodemon
+1. Install from [https://git-scm.com/download/mac](https://git-scm.com/download/mac)
+2. After download, run the installer and follow any instructions there to get setup
+
+# Visual Studio Code
+1. Install from [https://code.visualstudio.com/Download](https://code.visualstudio.com/Download)
+2. Once it's downloaded and setup open the application
+3. Click on the **Extensions** icon in the left sidebar and search for and install `Shan.code-settings-sync`
+4. Once it's installed press `Command+Shift+P` and in the bar that shows up top type `>Sync`
+5. It will ask you for a Gist ID, use `f1fca5f8436319b010cbb07ee2c80a41`
+6. This should download all the extensions + settings I use. You may need to restart VSCode for everything to take effect
+
+# ESLint
+"Linting" is the process of running a program that will analyse code for potential errors. [ESLint](https://eslint.org/) has become one of the go-to linters, it will help you catch errors in your code as you type and auto-fix some smaller stuff.
+
+1. Open Terminal
+2. Type `sudo npm install -g eslint` and press Enter
+3. Type in your password in terminal when it prompts
+4. Once EsLint is installed, we're next going to install AirBnb's default ESLint settings
+5. Still in terminal paste the following and press Enter
+
+```bash
+(
+  export PKG=eslint-config-airbnb;
+  npm info "$PKG@latest" peerDependencies --json | command sed 's/[\{\},]//g ; s/: /@/g' | xargs npm install --save-dev "$PKG@latest"
+)
+```
+# Nodemon
+This is an application that helps with local development. It automatically restarts your local server anytime you make changes to your backend code.
+
+1. Open Terminal
+2. Type `sudo npm install -g nodemon` and press Enter
+3. Enter your password when it asks
+
+# Bower
+
+1. Open Terminal and type `npm install -g bower` and press Enter
+2. It might ask for your password, I'm not sure
+
+# SourceTree
+This is the application we'll use for our version control keeping everything in sync with Github.
+
+1. Follow the instructions for installation on Atlassian's site: [Install SourceTree](https://confluence.atlassian.com/get-started-with-sourcetree/install-sourcetree-847359094.html)
+2. You'll need to create an Atlassian account during this process but it's free
+3. We'll do the connecting to Github bit when you're here in SF
+
+# Bookmarks
+These are all the sites I have bookmarked for development:
+
+- 
