@@ -1,8 +1,13 @@
 ### Table of Contents:
 - [Command Line Tools](#command-line-tools)
 - [Node.js](#nodejs)
+- [Git](#git)
 - [Visual Studio Code](#visual-studio-code)
 - [ESLint](#eslint)
+- [Nodemon](#nodemon)
+- [Bower](#bower)
+- [SourceTree](#sourcetree)
+- [Bookmarks](#bookmarks)
 
 ---
 
@@ -78,6 +83,10 @@ This is the application we'll use for our version control keeping everything in 
 3. We'll do the connecting to Github bit when you're here in SF
 
 # Bookmarks
-These are all the sites I have bookmarked for development:
+These are all the sites I have bookmarked for development. They might not all be available to you yet until we get you signed in and stuff.
 
-- 
+- [Local Server](http://localhost:3000/#/)
+- [Firebase](https://console.firebase.google.com/u/0/project/impact-3dbf6/overview)
+- [Heroku App Pipeline](https://dashboard.heroku.com/pipelines/01aa2073-1c6c-47d2-9993-0ca921712391)
+- [Angular Material](https://material.angularjs.org/latest/)
+- [Papertrail Logging for Production Site](https://papertrailapp.com/systems/launchsquadimpact/events)
