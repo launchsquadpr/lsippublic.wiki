@@ -2,6 +2,6 @@
 - [Team Guides](https://github.com/launchsquadpr/lsippublic/wiki/Team-Guides)
 - [Client Guides](https://github.com/launchsquadpr/lsippublic/wiki/Client-Guides)
 - New Biz
-- Feature How-To's
+- [Feature Guides](https://github.com/launchsquadpr/lsippublic/wiki/Feature-Guides)
 - [FAQs](https://github.com/launchsquadpr/lsippublic/wiki/FAQs)
 - [Admin](https://github.com/launchsquadpr/lsippublic/wiki/Admin)
