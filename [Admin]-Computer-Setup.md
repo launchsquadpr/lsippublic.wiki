@@ -90,3 +90,6 @@ These are all the sites I have bookmarked for development. They might not all be
 - [Heroku App Pipeline](https://dashboard.heroku.com/pipelines/01aa2073-1c6c-47d2-9993-0ca921712391)
 - [Angular Material](https://material.angularjs.org/latest/)
 - [Papertrail Logging for Production Site](https://papertrailapp.com/systems/launchsquadimpact/events)
+- [Angular Documentation (we use Angular 1.5.8)](https://code.angularjs.org/1.5.8/docs/guide)
+- [Lodash Documentation](https://lodash.com/docs/4.17.4)
+- [ESLint Documentation](https://eslint.org/)
