@@ -1,2 +1,9 @@
 ### Table of Contents:
 - [Coverage Reports](https://github.com/launchsquadpr/lsippublic/wiki/%5BFeature%5D-Coverage-Reports)
+- Competitor Queue
+- Google News Sweep
+- Advanced Search
+- Exporting Coverage
+- Table Views + Columns
+- Bookmarks
+  - From Slack
