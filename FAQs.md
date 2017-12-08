@@ -1,4 +1,5 @@
 - [How Do I Access the LS/IP? How Do I Create An Account?](#how-do-i-access-the-lsip-how-do-i-create-an-account)
+- [What the LS/IP Can & Can't Do](#what-the-lsip-can--cant-do)
 - [How does the LS/IP compare to other tracking services (e.g. Trendkite, MeltWater, AirPR)?](#how-does-the-lsip-compare-to-other-tracking-services-eg-trendkite-meltwater-airpr)
 - [Why Does Older or Imported Coverage Not Have All Metrics?](#why-does-older-or-imported-coverage-not-have-all-metrics)
 - [What Types of Coverage Can We Add?](#what-types-of-coverage-can-we-add)
@@ -14,6 +15,22 @@ You do not need to create a username or password to access the LS/IP. It uses Go
 3. You will be prompted to sign in with your LaunchSquad Google Account
 4. Once at your homepage, select which teams you are a member of from the sidebar on the left
 5. That's it you're all set. You can edit your teams at any point in the future as well.
+
+# What The LS/IP Can & Can't Do
+## Can
+- Coverage tracking
+- Google news scraping
+- Exports
+- Social tracking
+- Google Analytics integration
+
+## Can't
+- Fully automated news tracking
+- Shareable web reports
+- Social monitoring
+- Social followers
+- Views for a piece of coverage
+
 
 # How does the LS/IP compare to other tracking services (e.g. Trendkite, MeltWater, AirPR)?
 
