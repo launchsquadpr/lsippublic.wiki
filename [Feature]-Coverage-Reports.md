@@ -4,7 +4,9 @@
   - [Shift + Click To Select Multiple At Once](#shift--click-to-select-multiple-at-once)
   - [Adjust Table Sort + Columns](#adjust-table-sort--columns)
 - **[Editing Content](#editing-content)**
-
+  - [Changing Text](#changing-text)
+  - [Adding Hyperlinks](#adding-hyperlinks)
+  - [Removing Blank Rows](#removing-blank-rows)
 ---
 
 # Selecting Coverage Highlights
@@ -38,10 +40,30 @@ The table columns are set by the columns in your **Default View** for your cover
 
 # Editing Content
 ## Changing Text
+You aren't able to drag and drop anything, but basically all elements of the page are now editable. You can add, edit, and delete text wherever you'd like. These changes will appear in both Email and PDF exports, but **won't be saved** if you reload or close the dialog window.
 
-## Adding Links
+![Editing content](https://firebasestorage.googleapis.com/v0/b/impact-3dbf6.appspot.com/o/wiki%2FchangingText.gif?alt=media&token=4721b5dd-48a1-425a-a282-47338473bdb7)
+
+## Adding Hyperlinks
+Adding hyperlinks is a little annoying, but it works ok once you know the flow. The steps are:
+
+1. Copy URL
+2. Paste URL into text input
+3. Select the text you want to add a hyperlink to
+4. Click the hyperlink button
+
+![Adding hyperlink](https://firebasestorage.googleapis.com/v0/b/impact-3dbf6.appspot.com/o/wiki%2FaddHyperlink.gif?alt=media&token=fbea3117-658e-4fab-8952-dc18a7be2767)
 
 ## Removing Blank Rows
+The HTML of the report is super weird to allow it to work in email programs, so sometimes you'll end up in a situation where you've deleted all the text from a row/paragraph, but it won't let you backspace anymore and the blank row is still there.
+
+To clear that blank row:
+- Right-click on the spot where the flashing cursor/caret is in the blank row
+- Choose `Inspect`
+- The web console will open up with the element selected
+- Look above what's highlighted into you see a piece of code that starts with `<tr`
+- Hover your mouse over the `<tr` code to make sure it's the right piece
+- Select the `<tr` element and press Delete on your keyboard
 
 # Exporting To PDF
 - Turn off Ad blocker
