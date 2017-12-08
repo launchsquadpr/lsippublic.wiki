@@ -1,9 +1,19 @@
+- [How Do I Access the LS/IP? How Do I Create An Account?](#how-do-i-access-the-lsip-how-do-i-create-an-account)
 - [How does the LS/IP compare to other tracking services (e.g. Trendkite, MeltWater, AirPR)?](#how-does-the-lsip-compare-to-other-tracking-services-eg-trendkite-meltwater-airpr)
 - [Why Does Older or Imported Coverage Not Have All Metrics?](#why-does-older-or-imported-coverage-not-have-all-metrics)
 - [What Types of Coverage Can We Add?](#what-types-of-coverage-can-we-add)
 - [What Do All The LS/IP Metrics Mean?](#what-do-all-the-metrics-mean)
 
 ---
+
+# How Do I Access the LS/IP? How Do I Create an Account?
+You do not need to create a username or password to access the LS/IP. It uses Google authentication so everything is tied to your existing LaunchSquad account. Signup should take <1 min.
+
+1. Go to [http://intelligence.launchsquad.com](http://intelligence.launchsquad.com)
+2. Enter your `@launchsquad.com` email address
+3. You will be prompted to sign in with your LaunchSquad Google Account
+4. Once at your homepage, select which teams you are a member of from the sidebar on the left
+5. That's it you're all set. You can edit your teams at any point in the future as well.
 
 # How does the LS/IP compare to other tracking services (e.g. Trendkite, MeltWater, AirPR)?
 
