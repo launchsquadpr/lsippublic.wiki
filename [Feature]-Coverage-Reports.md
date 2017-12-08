@@ -57,13 +57,19 @@ Adding hyperlinks is a little annoying, but it works ok once you know the flow. 
 ## Removing Blank Rows
 The HTML of the report is super weird to allow it to work in email programs, so sometimes you'll end up in a situation where you've deleted all the text from a row/paragraph, but it won't let you backspace anymore and the blank row is still there.
 
+![blank row](https://cl.ly/453v3f373j1c/Image%202017-12-07%20at%205.51.50%20PM.png)
+
 To clear that blank row:
-- Right-click on the spot where the flashing cursor/caret is in the blank row
-- Choose `Inspect`
-- The web console will open up with the element selected
-- Look above what's highlighted into you see a piece of code that starts with `<tr`
-- Hover your mouse over the `<tr` code to make sure it's the right piece
-- Select the `<tr` element and press Delete on your keyboard
+- Keep your text-caret where it's at in the blank row
+- **Right-Click** on the flashing text-caret and choose `Inspect` in the right-click menu
+- This will open the web console and you'll see a bunch of HTML in there
+- Inside the web console you'll see a bit of code highlighted. That's what you just right-clicked on
+- Look a little above the highlighted code. You're looking for a piece of code that starts with **`<tr`**
+  ![](https://cl.ly/223R380C020b/Image%202017-12-07%20at%205.57.41%20PM.png)
+- **Left-Click** on the **`<tr`** row in the console
+- Then press **Delete** on your keyboard
+
+![](https://firebasestorage.googleapis.com/v0/b/impact-3dbf6.appspot.com/o/wiki%2FclearBlankRow.gif?alt=media&token=b83c227e-4ae9-4041-a66b-64c552d118d9)
 
 # Exporting To PDF
 - Turn off Ad blocker
