@@ -69,7 +69,9 @@ To clear that blank row:
 - **Left-Click** on the **`<tr`** row in the console
 - Then press **Delete** on your keyboard
 
-![](https://firebasestorage.googleapis.com/v0/b/impact-3dbf6.appspot.com/o/wiki%2FclearBlankRow.gif?alt=media&token=b83c227e-4ae9-4041-a66b-64c552d118d9)
+![clear blank row gif](https://firebasestorage.googleapis.com/v0/b/impact-3dbf6.appspot.com/o/wiki%2FclearBlankRow.gif?alt=media&token=b83c227e-4ae9-4041-a66b-64c552d118d9)
+
+*[Back to Table of Contents](#table-of-contents)*
 
 # Exporting To PDF
 - Turn off Ad blocker
