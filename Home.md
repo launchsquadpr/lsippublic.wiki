@@ -2,6 +2,8 @@
 <img src="https://cl.ly/070f0d2p330A/LSIP%20New%20Biz%20Mockup_2.png" width="500">
 </p>
 
+[http://intelligence.launchsquad.com](http://intelligence.launchsquad.com)
+
 Welcome to the LaunchSquad Intelligence Platform (LS/IP) wiki! Here you can find onboarding guides, FAQs, and documentation resources to give to clients.
 
 Check out the sidebar or table below to navigate to the pages and areas you need.
