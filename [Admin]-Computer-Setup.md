@@ -1,0 +1,8 @@
+- VSCode
+  - Sync
+- ESLint
+- Github
+- SourceTree
+- Command Line tools (Xcode)
+- Node
+- Nodemon
