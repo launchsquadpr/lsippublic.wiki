@@ -4,7 +4,7 @@
 ---
 
 # Selecting Coverage Highlights
-### Highlights
+## Highlights
 You no longer have to display *all* coverage for your team or competitors within the report. You can now select "Highlights" to call out specific articles, while the remaining coverage will still get included in the share of voice chart or summary stats.
 
 In the images below you can see I selected 3 of 5 articles to call out as Highlights. Only those 3 articles show up in the coverage section, but the "Pieces of Coverage" and "Social Shares" metrics reflect data from *all* 5 articles.
@@ -12,12 +12,23 @@ In the images below you can see I selected 3 of 5 articles to call out as Highli
 ![Selecting Coverage](https://cl.ly/0L3w2i0d3Y12/Image%202017-12-07%20at%205.01.59%20PM.png)
 ![Displayed coverage](https://cl.ly/1Z2o2F2o0t0w/Image%202017-12-07%20at%205.02.47%20PM.png)
 
-### Shift + Click To Select Multiple At Once
+## Shift + Click To Select Multiple At Once
 Just like normal coverage you can hold `Shift` when clicking a checkbox in the table to select multiple articles at once.
 
-### Adjust Table Sort + Columns
-- Columns pull from your default view so change that if you want the columns to change
-![Multiselect](https://cl.ly/1d003W3C3F2A/Screen%20Recording%202017-12-07%20at%2005.12%20PM.gif)
+![Multiselect](https://firebasestorage.googleapis.com/v0/b/impact-3dbf6.appspot.com/o/wiki%2Fmultiselect.gif?alt=media&token=965cc03f-359f-416a-9330-9a077194225d)
+
+## Adjust Table Sort + Columns
+This is for the tables where you select your team and competitor highlights:
+
+**Sorting** 
+This is decided by the option you selected on the Initial Settings screen
+
+![Sorting options](https://cl.ly/3B0w3z2E201W/Image%202017-12-07%20at%205.18.45%20PM.png)
+
+**Table Columns**
+The table columns are set by the columns in your **Default View** for your coverage and competitors. Use the "Customize Columns..." feature to change which ones appear.
+
+![Table columns](https://cl.ly/220M160o2W1p/Image%202017-12-07%20at%205.19.46%20PM.png)
 
 # Editing Content
 
