@@ -7,6 +7,8 @@
   - [Changing Text](#changing-text)
   - [Adding Hyperlinks](#adding-hyperlinks)
   - [Removing Blank Rows](#removing-blank-rows)
+- **[Exporting to PDF](#exporting-to-pdf)**
+- **[Copying to Email](#copying-to-email)**
 ---
 
 # Selecting Coverage Highlights
@@ -66,16 +68,31 @@ To clear that blank row:
 - Inside the web console you'll see a bit of code highlighted. That's what you just right-clicked on
 - Look a little above the highlighted code. You're looking for a piece of code that starts with **`<tr`**
   ![](https://cl.ly/223R380C020b/Image%202017-12-07%20at%205.57.41%20PM.png)
-- **Left-Click** on the **`<tr`** row in the console
-- Then press **Delete** on your keyboard
+- **Right-Click** on the **`<tr`** row in the console and choose **Delete Element**
 
-![clear blank row gif](https://firebasestorage.googleapis.com/v0/b/impact-3dbf6.appspot.com/o/wiki%2FclearBlankRow.gif?alt=media&token=b83c227e-4ae9-4041-a66b-64c552d118d9)
+![clear blank row gif](https://firebasestorage.googleapis.com/v0/b/impact-3dbf6.appspot.com/o/wiki%2FclearBlankRow2.gif?alt=media&token=ba19af53-bc67-46b9-a7df-c58c8863f4f6)
 
 *[Back to Table of Contents](#table-of-contents)*
 
 # Exporting To PDF
-- Turn off Ad blocker
+- Once you've finished editing the report to your liking, click the purple PDF button in the lower right hand corner
+- It will load for 5+ seconds and then download the PDF file to your computer
+- The report creation dialog does not close itself after the download; that way you can make any additional edits if you notice an error in the PDF file
+
+![Export to pdf](https://cl.ly/1r190M152j2F/Image%202017-12-08%20at%2011.31.32%20AM.png)
+
+*[Back to Table of Contents](#table-of-contents)*
 
 # Copying To Email
-- Can't be in Inbox or Google Docs
-- Must turn off extensions like Mixmax and use Gmail old compose window
+1. Click the pink Email icon in the lower right hand corner of the report dialog
+2. This will copy the report to your clipboard and you can `Command+V` paste it into Gmail's new message compose window
+3. You can type stuff into the email before and after pasting, and once you've pasted the report you can edit it in the email window just like normal
+
+There are a few things to keep in mind when copying the report to deliver in an email:
+- You must paste into **Gmail's compose window**. It can't be Google Inbox, Apple Mail, or Google Docs. I don't know why those other programs won't parse the HTML correctly, but I just know it doesn't work when you paste it there
+- You must use Gmail's **old compose window**. If you have email extensions like Mixmax, you should see an option in the upper right hand corner of the new email modal that says "Use old Gmail compose" (or something to that effect). If you paste directly into the Mixmax new message modal it will get messed up
+
+![Copy to email](https://cl.ly/0924272F0o39/Image%202017-12-08%20at%2011.38.48%20AM.png)
+
+*[Back to Table of Contents](#table-of-contents)*
+
