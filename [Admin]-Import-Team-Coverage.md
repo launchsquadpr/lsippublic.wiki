@@ -46,7 +46,7 @@ During the onboarding process the team should have duplicated their existing tra
 # Run Scripts
 ### runOnceAtStart()
 - Go to Lines 28 & 29 in the `importCoverage2.js` file
-- Comment out `mainImportFunction()` and uncomment `runOnceAtStart()`
+- Comment out `mainImportFunction()` and uncomment `runOnceAtStart()` MAKE SURE TO COMMAND S after every comment change!
 - In the terminal type `node importCoverage2.js` and press Enter
   - This will run the `runOnceAtStart()` function. It should generate `success.json` and `toImport.json` files in the "importing" folder and will say "Finished the runOnceAtStart() Function" in the console when it's done
   - When it's done you can press `Control+C` in the terminal to kill the process
@@ -59,3 +59,7 @@ During the onboarding process the team should have duplicated their existing tra
 
 # Delete Completed Files
 - Once all coverage is imported you can delete the `.csv` and `.json` files created in the "importing" folder. This way they don't get input into Github and take up space
+
+# Check Through GitHub
+— After you delete the .json & .csv, jump into GitHub and check the recently uploaded file
+— Write a new summary as "added [team name] to LSIP" and then commit and push
