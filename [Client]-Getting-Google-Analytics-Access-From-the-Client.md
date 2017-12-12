@@ -12,7 +12,7 @@ On a broader level, integrating with Google Analytics allows us to explore quest
 Looking at this information gives us concrete user data to make more accurate decisions and strategy changes. We can use visitor behavior to help inform which publications we pitch, what type of messaging to use, and how to better optimize the client's site and conversion funnel.
 
 # What We Need To Get Setup
-- The client needs to grant **read-only** access to `aseverance@launchsquad.com`
+- The client needs to grant **read-only** access to `jharrington@launchsquad.com` **AND** `aseverance@launchsquad.com`
 - They only need to grant access on the specific View they'd like to track referral traffic on
 - We can only monitor one specific View within their Google Analytics property
 
