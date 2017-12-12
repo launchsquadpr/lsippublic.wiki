@@ -1,10 +1,11 @@
 # Overview
-1. Go to the [Add / Edit Competitors Form](http://intelligence.launchsquad.com/admin/addCompetitors) on the LS/IP
-2. Select which team you want to add or edit competitors for
-3. If it's a new team with no competitors, make sure to add the LaunchSquad team's Twitter and Facebook handles first (see the Twitter + Facebook sections in the table below for proper formatting)
-4. Press the red plus button to add a new competitor for that team
-5. You can also remove any existing competitors for a team by pressing the X in the upper right hand corner of the card
-6. When all changes have been made press the purple Save button
+1. Go to the [Add / Edit Competitors Form](http://localhost:3000/#/admin/addCompetitors) on the LS/IP
+2. Open the [Competitor Onboarding Responses Google Sheet](https://docs.google.com/a/launchsquad.com/spreadsheets/d/1SNcNRZ_YuQfPWBGIRNprtAGlWZy-dvaOLUzSyM7M28U/edit?usp=forms_web_b#gid=862039376)
+3. Select which team you want to add or edit competitors for
+4. If it's a new team with no competitors, make sure to add the LaunchSquad team's Twitter and Facebook handles first (see the Twitter + Facebook sections in the table below for proper formatting)
+5. Press the red plus button to add a new competitor for that team
+6. You can also remove any existing competitors for a team by pressing the X in the upper right hand corner of the card
+7. When all changes have been made press the purple Save button
 
 # Inputs
 | Input | Description |
