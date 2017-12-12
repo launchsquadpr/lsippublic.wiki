@@ -1,6 +1,6 @@
 All guides in this section are designed for general client talking points, information that can be copy/pasted into emails, or downloadable guides. **You should not direct clients directly to this wiki page or any links within.**
 
-- **The LS/IP + New Biz**
+- **[The LS/IP + New Biz](https://github.com/launchsquadpr/lsippublic/wiki/New-Biz)**
   - RFP text, LaunchSquad branded slides, quick overview of features, and comparison to other commercial media monitoring platforms
 - **Introducing the LS/IP to New/Existing Clients**
   - Talking points for initially introducing the idea of the LS/IP to clients before setup occurs
