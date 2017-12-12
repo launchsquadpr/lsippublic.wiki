@@ -7,11 +7,12 @@ The three main parts of adding a new team to the LS/IP are:
 Check out the sections below for information on each part. Note that not all teams require all parts.
 
 # Enter data from spreadsheet responses
-1. Open the [LS/IP New Team Page](http://localhost:3000/#/admin/newTeam) and [Onboarding Google Form Responses](https://docs.google.com/a/launchsquad.com/spreadsheets/d/1zaMfDXpls9PAe79AU2Oyp6tdFADzqgfDUWzcJG2ZDQA/edit?usp=drive_web) in separate windows
-2. Select the new team you want to add from the dropdown in the Google Sheet
+1. Open VSCode and startup a local server by running `nodemon`
+2. Open the [LS/IP New Team Page](http://localhost:3000/#/admin/newTeam) and [Onboarding Google Form Responses](https://docs.google.com/a/launchsquad.com/spreadsheets/d/1zaMfDXpls9PAe79AU2Oyp6tdFADzqgfDUWzcJG2ZDQA/edit?usp=drive_web) in separate windows
+3. Select the new team you want to add from the dropdown in the Google Sheet
 <img src="https://cl.ly/0K3a1a3J0d0P/Image%202017-11-30%20at%205.35.36%20PM.png" width="600">
 <br><br>
-3. Enter the information from the spreadsheet into the LS/IP form.
+4. Enter the information from the spreadsheet into the LS/IP form.
 
 Here's a rundown of what each of the metrics mean in each section...
 
