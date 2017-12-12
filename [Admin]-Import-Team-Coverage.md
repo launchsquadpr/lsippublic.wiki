@@ -61,5 +61,5 @@ During the onboarding process the team should have duplicated their existing tra
 - Once all coverage is imported you can delete the `.csv` and `.json` files created in the "importing" folder. This way they don't get input into Github and take up space
 
 # Check Through GitHub
-— After you delete the .json & .csv, jump into GitHub and check the recently uploaded file
-— Write a new summary as "added [team name] to LSIP" and then commit and push
+- After you delete the .json & .csv, jump into GitHub and check the recently uploaded file
+- Write a new summary as "added [team name] to LSIP" and then commit and push
