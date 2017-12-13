@@ -87,6 +87,15 @@ This combination means that although Twitter shares within the LS/IP are as accu
 It's important to note however that those missed Twitter shares represent a very small percentage (typically < 3%) of total Twitter shares, and only come into play for articles getting over ~1,000 shares or entered into the platform more than 7 days after the initial publication date.
 
 ## Google Analytics
+Google Analytics is a tool that tracks a client's website traffic and what people do once they arrive. By integrating the LS/IP with Google Analytics, we’re able to track visitors to the client's website from articles that included a link back to the site. Each of the metrics below are accessed directly via the [Google Analytics API](https://developers.google.com/analytics/devguides/reporting/core/v4/) and display the information only for users that clicked on a link directly from an article, not traffic to the client's site as a whole:
+
+- **Sessions:** How many people visited your site directly from clicking on the link within this article.
+- **Average Time On Page:** Of those referred visitors, what was the average length of time they spent on your website.
+- **Bounce Rate:** The percentage of referred visitors who “bounce” or leave after only viewing one page on the website.
+- **Pages / Session:** "Pages Per Session." How many other pages of the website these users visited on average.
+- **Goal Completions All (if applicable):** [Google Analytics Goals](https://support.google.com/analytics/answer/1012040?hl=en) are set up by the client and are custom defined within their Google Analytics setup. They’re used to measure how often users complete specific actions (e.g. Account creations, e-book downloads, careers page visits, etc.). The Goal Completions All metric adds up completions across all client-defined goals from users sent from this piece of coverage. If no goals are defined, this will display as zero.
+
+An important caveat to keep in mind with Google Analytics PR Referral Traffic is that we are only able to directly track a very small subset of users. On average, only 30% of coverage typically includes a link back to a client's site, and even when a link is present many users will access the site in other ways (i.e. by Googling the company or entering its URL directly) which cannot be attributed directly to a specific article despite still originating from coverage.
 
 ## Unique Monthly Visitors (UMV)
 
