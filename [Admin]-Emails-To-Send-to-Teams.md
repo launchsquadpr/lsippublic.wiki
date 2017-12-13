@@ -3,7 +3,7 @@ These are email templates I've used for sending to LaunchSquad teams. Feel free 
 - [Laying Out Steps for Initial Setup](#laying-out-steps-for-initial-setup)
 - [Team Is Now Setup on the LS/IP](#team-is-now-setup-on-the-lsip)
   - [Past Coverage Has Been Imported](#past-coverage-has-been-imported)
-  - Competitor Tracking Has Been Setup
+  - [Competitor Tracking Has Been Setup](#competitor-tracking-has-been-setup)
   - If Team Hasn't Asked Client For Google Analytics Access Yet
 
 ---
@@ -47,4 +47,5 @@ Below is the base email for letting a team know they're now setup and ready to g
 ## Past Coverage Has Been Imported
 > Past `Team Name` coverage you provided has been imported and is accessible within the LS/IP. Note that imported coverage (which has a pink asterisk beside it in the Coverage List) will not have full social shares because of limitations in Twitter's API, so imported coverage should not be used in any kind of social analysis.
 
-## 
+## Competitor Tracking Has Been Setup
+> Competitor tracking for `[List competitors that have been added]` has been setup as well. The **Google News Sweep** feature should be used *every time* before checking your team's Competitor Queue, and the **Competitor Queue** should be checked and cleared every 2-3 days. If you go longer than that between checks, coverage might no longer show up in Google News and it will affect the accuracy of social shares for competitors. Please reach out if you'd like a quick demo of how the Competitor Tracking setup works!
