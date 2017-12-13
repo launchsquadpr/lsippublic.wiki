@@ -9,4 +9,4 @@ This section is for LS/IP Admins only.
 - [Emails To Send to Teams](https://github.com/launchsquadpr/lsippublic/wiki/%5BAdmin%5D-Emails-To-Send-to-Teams#team-is-now-setup-on-the-lsip)
 - [Import Team Coverage](https://github.com/launchsquadpr/lsippublic/wiki/%5BAdmin%5D-Import-Team-Coverage)
 - [Manually Verify a Client Account](https://github.com/launchsquadpr/lsippublic/wiki/%5BAdmin%5D-Manually-Verify-a-Client-Account)
-
+- [Retroactive Google Analytics](https://github.com/launchsquadpr/lsippublic/wiki/%5BAdmin%5D-Retroactive-Google-Analytics)
