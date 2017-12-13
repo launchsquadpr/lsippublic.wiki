@@ -1,3 +1,5 @@
+*[Home](https://github.com/launchsquadpr/lsippublic/wiki/) > [Team Guides](https://github.com/launchsquadpr/lsippublic/wiki/Team-Guides) > [How To Add Competitor Tracking For Your Team](https://github.com/launchsquadpr/lsippublic/wiki/%5BTeam%5D-How-To-Add-Competitor-Tracking-For-Your-Team)*
+
 ### Table of Contents:
 - [Overview](#overview)
 - [Historical Coverage](#historical-coverage)
