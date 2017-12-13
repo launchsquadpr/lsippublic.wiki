@@ -13,6 +13,9 @@ This is for when you've already added a team to the LS/IP, but they've finally g
 7. Still in Firebase, go to path `coverage/[Team Name]`
 8. In the upper right hand corner click the vertical three dots icon and choose Export JSON. This will be your backup in case something gets messed up when running the later code.
 
+# Checking For Custom Google Analytics Goals
+Open the [Custom Google Analytics Goals](https://github.com/launchsquadpr/lsippublic/wiki/%5BAdmin%5D-Google-Analytics-Custom-Goals) page in a new tab. And follow the instructions there.
+
 # Code Setup
 1. Open VSCode
 2. Open the terminal in VSCode
