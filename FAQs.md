@@ -1,3 +1,5 @@
+*[Home](https://github.com/launchsquadpr/lsippublic/wiki/) > [FAQs](https://github.com/launchsquadpr/lsippublic/wiki/FAQs/)*
+
 - [How Do I Access the LS/IP? How Do I Create An Account?](#how-do-i-access-the-lsip-how-do-i-create-an-account)
 - [What the LS/IP Can & Can't Do](#what-the-lsip-can--cant-do)
 - [How does the LS/IP compare to other tracking services (e.g. Trendkite, MeltWater, AirPR)?](#how-does-the-lsip-compare-to-other-tracking-services-eg-trendkite-meltwater-airpr)
