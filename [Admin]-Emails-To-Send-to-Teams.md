@@ -4,7 +4,6 @@ These are email templates I've used for sending to LaunchSquad teams. Feel free 
 - [Team Is Now Setup on the LS/IP](#team-is-now-setup-on-the-lsip)
   - [Past Coverage Has Been Imported](#past-coverage-has-been-imported)
   - [Competitor Tracking Has Been Setup](#competitor-tracking-has-been-setup)
-  - If Team Hasn't Asked Client For Google Analytics Access Yet
 
 ---
 
