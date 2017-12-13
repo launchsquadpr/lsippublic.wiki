@@ -110,6 +110,11 @@ It is important for both teams and clients to know that **UMV IS NOT A STAND IN 
 We as a company should never conflate UMV and impressions/reach and we should guide clients away from seeing them as a key performance indicator.
 
 ## Custom Metrics
+Each team within the LS/IP is able to define their own set of "Custom Metrics" that they want to track that are specific to that team.
+
+While we track standardized Qualitative, Social, and Google Analytics metrics across all accounts, Custom Metrics give teams the ability to track and analyze more flexible metrics that might only be applicable to that account.
+
+Common Custom Metric are "Driven vs. Organic", "Publication Type", "Client Contact Mentioned", and "Key Message". Teams can have an unlimited number of custom metrics, and all answers to these metrics are input manually by a member of the LaunchSquad team when submitting a new piece of coverage.
 
 ---
 
