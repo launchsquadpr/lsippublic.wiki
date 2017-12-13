@@ -4,6 +4,7 @@
 - [Why Does Older or Imported Coverage Not Have All Metrics?](#why-does-older-or-imported-coverage-not-have-all-metrics)
 - [What Types of Coverage Can We Add?](#what-types-of-coverage-can-we-add)
 - [What Do All The LS/IP Metrics Mean?](#what-do-all-the-metrics-mean)
+- [Why Do We Use Median Instead of Average?](#why-do-we-use-median-instead-of-average)
 
 ---
 
@@ -66,3 +67,10 @@ Stuff
 
 # What do all the metrics mean? 
 (Qualitative, Social, Google Analytics, Custom)
+
+---
+
+# Why Do We Use Median Instead of Average?
+Both median and average/mean are designed to help give insight into the "central tendency" of a dataset. Mean works well when the dataset has a large sample size and few if any outliers. However, that is very rarely the case for coverage within the LS/IP which sees an uneven distribution of social shares rather than following a more bell curve pattern.
+
+For situations like that, the median is the better measure of what's *actually* the central tendency of a dataset and gives teams a more accurate understanding of what level of shares, sessions, etc. to expect.
