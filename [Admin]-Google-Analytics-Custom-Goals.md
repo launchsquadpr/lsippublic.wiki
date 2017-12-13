@@ -1,0 +1,1 @@
+When you add a new team's Google Analytics it is always good to check out which goals they have setup in their Google Analytics account and add those in.
