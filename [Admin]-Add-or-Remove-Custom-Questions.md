@@ -28,6 +28,29 @@ addQuestion('demo', {
 ```
 10. Open the terminal inside VSCode
 11. Copy/paste `node api/batchJobs/customQuestions.js` and press Enter
-12. If it says it successfully added the question in the log you can type `Control+C` to kill the terminal process
+12. It should run and then say it was successfully added and it should automatically close the database connection
 
 # Removing an Existing Custom Question
+1. Open VSCode
+2. Open the file `api/batchJobs/customQuestions.js`
+4. Comment out the `addQuestion()` block around Lines 9 - 13 so it doesn't run
+5. Un-comment the `removeQuestion()` block so it does run
+6. Update the teamName inside the `removeQuestion()` function call
+7. Open up Firebase to `teams/[teamName]/customQuestions` and open the custom questions array until you find the question they want to remove. You want to get the **`model`** from it.
+7. Paste the `model` name from Firebase into the second argument in the `removeCustomQuestion()` function call
+8. **SAVE THE FILE**
+9. The file should now look something like this. Imagine I was removing the custom metric of Publication Type from the Demo Team
+
+```javascript
+// addQuestion('demo', {
+//   forCompetitors: false,
+//   model: 'publicationType',
+//   question: 'Publication Type',
+//   answers: ['Biz','Local','Tech','Trade'],
+// });
+
+removeQuestion('demo','publicationType');
+```
+10. Open the terminal inside VSCode
+11. Copy/paste `node api/batchJobs/customQuestions.js` and press Enter
+12. It should run and then say it was successfully removed and it should automatically close the database connection
