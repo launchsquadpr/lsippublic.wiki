@@ -12,3 +12,5 @@ When you add a new team's Google Analytics it is always good to check out which 
 
 # Setting Up Goals in VSCode
 1. Open VSCode
+2. Open the terminal in VSCode
+3. Open the file `api/batchJobs/addGaCustomGoals.js`
