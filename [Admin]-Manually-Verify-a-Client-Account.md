@@ -29,6 +29,6 @@ const newUser = {
 updateUser('7LXzO2tG9WgrmZI4ZCv1vs2kJXI3','John Doe');
 ```
 
-8. In the terminal copy/paste `api/batchJobs/adminAddUser.js` and press Enter to run it
+8. In the terminal copy/paste `node api/batchJobs/adminAddUser.js` and press Enter to run it
 9. If you get a success message that the user was updated you can press `Control + C` in the terminal to kill the process
 10. You (or the team) should now reach out to the client and ask them to revisit or reload [http://intelligence.launchsquad.com](http://intelligence.launchsquad.com) and see if that fixed their issue.
