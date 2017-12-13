@@ -1,3 +1,5 @@
+*[Home](https://github.com/launchsquadpr/lsippublic/wiki/) > [Team Guides](https://github.com/launchsquadpr/lsippublic/wiki/Team-Guides)*
+
 This page houses everything you need to know to get your team setup and running on the LS/IP. It covers:
 
 - [How To Create An Account](https://github.com/launchsquadpr/lsippublic/wiki/FAQs#how-do-i-access-the-lsip-how-do-i-create-an-account)
