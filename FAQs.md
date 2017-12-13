@@ -77,7 +77,20 @@ These are all entered manually by a member of the LaunchSquad team ensuring accu
 | Link Back | The options are `Yes` and `No`. This looks at whether the article included a link back to the client's website. Link backs are beneficial because they help boost client SEO as well as enable us to track referral traffic to the client's website via the LS/IP's Google Analytics Integration. Link backs are rare however and only 30% of coverage on average includes a link back. |
 | Name In Title? | The options are `Yes` and `No`. We use this metric to help give a stand-in for "Features" vs. "Mention" when comparing client coverage to competitor coverage. |
 
-(Qualitative, Social, Google Analytics, Custom)
+## Social Metrics
+For Facebook, LinkedIn, Google+, and Pinterest, all shares you see within the LS/IP are gotten [directly from the social platform's themselves](https://gist.github.com/jonathanmoore/2640302) meaning the shares are accurate and precise.
+
+For Twitter however, shares listed in the LS/IP might be less than the actual amount shared on Twitter. This is due to constrains in Twitter's API and this shares issue affects all platforms and publications using Twitter's Public API. In their [Search API](https://dev.twitter.com/rest/public/search), Twitter purposefully does not return *all* tweets matching a search **and** does not return any tweets older than 7 days. 
+
+This combination means that although Twitter shares within the LS/IP are as accurate as Twitter allows them to be, they might not represent the **full** amount of times a specific piece of coverage was shared.
+
+It's important to note however that those missed Twitter shares represent a very small percentage (typically < 3%) of total Twitter shares, and only come into play for articles getting over ~1,000 shares or entered into the platform more than 7 days after the initial publication date.
+
+## Google Analytics
+
+## Unique Monthly Visitors (UMV)
+
+## Custom Metrics
 
 ---
 
