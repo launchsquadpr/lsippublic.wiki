@@ -1,5 +1,7 @@
 All guides in this section are designed for general client talking points, information that can be copy/pasted into emails, or downloadable guides. **You should not direct clients directly to this wiki page or any links within.**
 
+[LS/IP and the Client Full Timeline](https://github.com/launchsquadpr/lsippublic/wiki/%5BClient%5D-LS-IP-and-the-Client-Full-Timeline)
+
 | Page | Description |
 | --- | --- |
 | **[The LS/IP + New Biz](https://github.com/launchsquadpr/lsippublic/wiki/New-Biz)** | RFP text, LaunchSquad branded slides, quick overview of features, and comparison to other commercial media monitoring platforms |
