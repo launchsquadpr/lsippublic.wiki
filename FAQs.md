@@ -65,7 +65,18 @@ Stuff
 
 ---
 
-# What do all the metrics mean? 
+# What do all the metrics mean?
+## Qualitative Metrics
+These are all entered manually by a member of the LaunchSquad team ensuring accuracy and human-review for hard to decipher metrics like Tone or Publication Tier.
+
+| Metric | Description |
+| --- | --- |
+| Coverage Tier | The options are `Primary`, `Secondary`, and `Tertiary`. These tiers are defined by the LaunchSquad team based both on readership of the publication as well as how relevant its audience is to that specific team |
+| Mention Length | The options are `Feature`, `Paragraph(s)`, and `Sentence`. A LaunchSquad team member reads the article and parses out how much of the piece mentioned the client |
+| Tone | The options are `Positive`, `Neutral`, and `Negative`. This is decided by a LaunchSquad team member after reading the article and only refers to the tone of sections mentioning the client, not the piece as a whole. | 
+| Link Back | The options are `Yes` and `No`. This looks at whether the article included a link back to the client's website. Link backs are beneficial because they help boost client SEO as well as enable us to track referral traffic to the client's website via the LS/IP's Google Analytics Integration. Link backs are rare however and only 30% of coverage on average includes a link back. |
+| Name In Title? | The options are `Yes` and `No`. We use this metric to help give a stand-in for "Features" vs. "Mention" when comparing client coverage to competitor coverage. |
+
 (Qualitative, Social, Google Analytics, Custom)
 
 ---
