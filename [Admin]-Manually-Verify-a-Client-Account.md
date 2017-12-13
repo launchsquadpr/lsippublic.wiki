@@ -17,7 +17,7 @@ This all typically happens because they haven't properly clicked on the verifica
 
 ```javascript
 // Create User
-// const newUser = {
+const newUser = {
   displayName: 'John Doe',
   email: 'jdoe@corviluk.com',
   emailVerified: true,
