@@ -1,3 +1,5 @@
+*[Home](https://github.com/launchsquadpr/lsippublic/wiki/) > [Team Guides](https://github.com/launchsquadpr/lsippublic/wiki/Team-Guides) > [How To Add Your Team To The LS/IP](https://github.com/launchsquadpr/lsippublic/wiki/%5BTeam%5D-How-To-Add-Your-Team-To-The-LS-IP/)*
+
 If you're setting up a new team at LaunchSquad this entire process should take <10 minutes. If you're setting up an existing team with past coverage it should take 15-30 minutes. But either way the setup process **should be completed within 2 weeks** of initially reaching out. 
 
 When everything is complete you will submit it through [this Google Form](https://docs.google.com/a/launchsquad.com/forms/d/e/1FAIpQLSfkgyyEn2-9M-DwwtteIZy38t08ssByIcJvcrgmKCCENdciIQ/viewform). Most teams keep a running Google Doc as they go to hang on to info before submitting.
