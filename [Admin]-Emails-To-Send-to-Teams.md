@@ -2,7 +2,7 @@ These are email templates I've used for sending to LaunchSquad teams. Feel free 
 
 - [Laying Out Steps for Initial Setup](#laying-out-steps-for-initial-setup)
 - [Team Is Now Setup on the LS/IP](#team-is-now-setup-on-the-lsip)
-  - Past Coverage Has Been Imported
+  - [Past Coverage Has Been Imported](#past-coverage-has-been-imported)
   - Competitor Tracking Has Been Setup
   - If Team Hasn't Asked Client For Google Analytics Access Yet
 
@@ -43,3 +43,8 @@ Below is the base email for letting a team know they're now setup and ready to g
 >
 > Best,    
 > `Name`
+
+## Past Coverage Has Been Imported
+> Past `Team Name` coverage you provided has been imported and is accessible within the LS/IP. Note that imported coverage (which has a pink asterisk beside it in the Coverage List) will not have full social shares because of limitations in Twitter's API, so imported coverage should not be used in any kind of social analysis.
+
+## 
