@@ -37,3 +37,6 @@ Here are the most common bugs I've run into with the LS/IP that are fixable-ish 
 10. This should now add a `teams` array for this user. Have them reload the LS/IP and see if that fixed it for them
  
 ## Possible Fix 2: Update Google Chrome
+I have no idea why, but certain versions of older Google Chrome browsers throw a weird error where they get mad about a trailing comma on certain lines within the LS/IP and crash when trying to load. It's not *all* older versions of Chrome, just one or two certain builds that I've run into with like 4 or 5 people.
+
+Have them update Google Chrome on their computer to the newest person. They can reach out to Emily or Steph if they need the admin password on their computer to be able to update.
