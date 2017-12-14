@@ -4,7 +4,7 @@ Here are the most common bugs I've run into with the LS/IP that are fixable-ish 
 - [The LS/IP Won't Load for a LaunchSquad Person](#the-lsip-wont-load-for-a-launchsquad-person)
 - [The LS/IP Won't Load for a Client](#the-lsip-wont-load-for-a-client)
 - [The LS/IP Won't Load for Anyone](#the-lsip-wont-load-for-anyone)
-- An Article is Showing as Super Old in the All Time Coverage Timeline Charts
+- A Team's All Time Coverage Chart Looks Wrong
 - Google News Sweep Won't Work
 - Some Articles For a Specific Team Won't Submit
 
@@ -63,3 +63,20 @@ If the LS/IP isn't loading for *anyone*, you should check out:
 If there is a reported outage on either of those platforms, there's nothing you can actually do to fix it or bring the LS/IP back faster, but it is good to know what's going on and to let people know what's up.
 
 Both Heroku and Firebase are major services used by a ton of large scale applications, so I've never seen them go down for too long. The longest the LS/IP has ever been out is like 20 minutes when Heroku was experiencing some issues, so just let teams know it should come back soon as you keep refreshing the status pages and the LS/IP to see if it's working again.
+
+# A Team's All Time Coverage Chart Looks Wrong
+I tried to catch most of these when I released the new dashboard features, but teams keep entering dates wrong so this will likely keep happening.
+
+Sometimes you'll see the charts in a team's "Breakdown" section of their dashboard look like this with all of the useful parts of the line chart scrunched to the right and a bunch of 0 dots on the left:
+
+![Coverage charts](https://cl.ly/1n3A3R1C0k2n/Image%202017-12-14%20at%2010.04.41%20AM.png)
+
+This is because the team has entered one or more pieces of coverage with the wrong date, usually somehow set to a date like 20-30 years ago.
+
+You'll need to hover your mouse over the older dots until you find the time period with 1 piece of coverage. Click on that time period dot and then click on the article so you get its dialog.
+
+Look in the URL bar and get the article's ID; it's the bit after `&article=`. Open Firebase in a new tab and go to path `coverage/[Team Name]/[Article Id]`.
+
+In another tab, open the article's URL and check what the *actual* date is supposed to be. Enter that new date into the `date` key in the opened Firebase tab. Make sure you don't overwrite the entire date format in Firebase (you want to keep the end bit between T and Z) just change the year-month-date part to the proper date.
+
+Head back to the open LS/IP dashboard tab and reload to see if that fixed the chart issue. Note that there might be *multiple* articles with incorrect dates and you'll have to track down and update them all before the charts get back to normal for that team.
