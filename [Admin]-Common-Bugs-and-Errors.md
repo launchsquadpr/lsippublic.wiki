@@ -4,9 +4,9 @@ Here are the most common bugs I've run into with the LS/IP that are fixable-ish 
 - [The LS/IP Won't Load for a LaunchSquad Person](#the-lsip-wont-load-for-a-launchsquad-person)
 - [The LS/IP Won't Load for a Client](#the-lsip-wont-load-for-a-client)
 - [The LS/IP Won't Load for Anyone](#the-lsip-wont-load-for-anyone)
-- A Team's All Time Coverage Chart Looks Wrong
-- Google News Sweep Won't Work
-- Some Articles For a Specific Team Won't Submit
+- [A Team's All Time Coverage Chart Looks Wrong](#a-teams-all-time-coverage-chart-looks-wrong)
+- [Google News Sweep Won't Work](#google-news-sweep-wont-work)
+- [Some Articles For a Specific Team Won't Submit](#some-articles-for-a-specific-team-wont-submit)
 
 ---
 
@@ -80,3 +80,25 @@ Look in the URL bar and get the article's ID; it's the bit after `&article=`. Op
 In another tab, open the article's URL and check what the *actual* date is supposed to be. Enter that new date into the `date` key in the opened Firebase tab. Make sure you don't overwrite the entire date format in Firebase (you want to keep the end bit between T and Z) just change the year-month-date part to the proper date.
 
 Head back to the open LS/IP dashboard tab and reload to see if that fixed the chart issue. Note that there might be *multiple* articles with incorrect dates and you'll have to track down and update them all before the charts get back to normal for that team.
+
+# Google News Sweep Won't Work
+This will likely be the #1 error you get messaged about. I unfortunately don't really have a good answer here, just sometimes it doesn't work. It's not like a random bug crashing it every so often, just sometimes either the LS/IP or Google News or Heroku or something is overloaded in someway and it takes too long to load all the competitor pages so they'll get a "Request Timeout" error.
+
+The first step is to have them wait 10-15 min and then reload and try again. If it keeps happening for them on that day, you should open VSCode and start your local server and just run the Google News Sweep from your computer, it won't crash on  your local server. I've had to do that for some teams before that are tracking like 8+ competitors and are trying to load 50 results per page. I run the Google News Sweep on my computer and then just select everything to go to their queue so they can deal with it there.
+
+# Some Articles For a Specific Team Won't Submit
+If a team is running into an issue where a specific article won't submit properly (but other still work), there's a few things to check.
+
+First step is to open VSCode, start nodemon, and then test out submitting the article yourself from localhost for that team. Make sure you're testing out submitting it through their team, not through the demo team. Keep an eye out on the logs in VSCode when submitting to see what errors might pop up.
+
+The #1 reason I've seen for this happening is that the client accidentally removed Google Analytics access to `jharrington@` email address, so now every time the team tries to submit an article with a Link Back it won't work because it can't properly access GA anymore.
+
+To test this, try submitting an article with Link Back set to No. If that works ok, try submitting the same article with Link Back set to Yes. If you get a Google Analytics error back in VSCode (usually a 403 Permission Denied error), that's a pretty good sign it's the Google Analytics issue described above.
+
+To fix this you should:
+
+1. Go to Firebase and path `teams/[Team Name]/googleAnalytics` and switch `hasGa` to `false`. This will allow the team to submit those articles even if they include a Link Back, it just won't attempt to get GA data anymore
+2. Tell the team to reach out to the client and have them re-grant access to `jharrington@launchsquad.com` and `lsipadmin@launchsquad.com` because those likely got removed by accident
+3. Once GA access has been granted back, go into Firebase and switch `hasGa` back to `true`
+4. Finally, you should go to the team's coverage list in the LS/IP and find any articles with a Link Back submitted during that period where you turned GA off
+5. For each article, click on it to open its dialog and then click the "Refresh Metrics" button. That should force a refresh and add GA data back in for that article.
