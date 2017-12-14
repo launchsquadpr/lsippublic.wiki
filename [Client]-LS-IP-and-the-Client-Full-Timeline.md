@@ -1,5 +1,5 @@
 ### Timeline Overview
-*Note that this timeline shifts if your very first project with a client is a launch. The LS/IP should be setup for the client **before** launch. It doesn't matter if you share it with them before launch, but you should be able to enter coverage into it.* 
+*Note that this timeline shifts if your very first project with a client is a launch. The LS/IP should be setup for the client **before** launch. It doesn't matter if you share access or tell them about it before then, but  it should be setup so you can enter coverage into it.* 
 
 *If you track all the launch coverage in a spreadsheet and try to import into the LS/IP later you'll lose social shares and qualitative data as well as not have access to the reporting features which would make an end of day launch report much easier. If you know a new client launch is coming up, reach out to Adam a couple days beforehand to get setup*
 
