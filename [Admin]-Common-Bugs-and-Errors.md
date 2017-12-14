@@ -2,7 +2,7 @@ Here are the most common bugs I've run into with the LS/IP that are fixable-ish 
 
 ### Common Bugs and Errors
 - [The LS/IP Won't Load for a LaunchSquad Person](#the-lsip-wont-load-for-a-launchsquad-person)
-- The LS/IP Won't Load for a Client
+- [The LS/IP Won't Load for a Client](#the-lsip-wont-load-for-a-client)
 - The LS/IP Won't Load for Anyone
 - An Article is Showing as Super Old in the All Time Coverage Timeline Charts
 - Google News Sweep Won't Work
@@ -39,4 +39,16 @@ Here are the most common bugs I've run into with the LS/IP that are fixable-ish 
 ## Possible Fix 2: Update Google Chrome
 I have no idea why, but certain versions of older Google Chrome browsers throw a weird error where they get mad about a trailing comma on certain lines within the LS/IP and crash when trying to load. It's not *all* older versions of Chrome, just one or two certain builds that I've run into with like 4 or 5 people.
 
-Have them update Google Chrome on their computer to the newest person. They can reach out to Emily or Steph if they need the admin password on their computer to be able to update.
+Have them update Google Chrome on their computer to the newest version. They can reach out to Emily or Steph if they need the admin password on their computer to be able to update.
+
+# The LS/IP Won't Load for a Client
+## Possible Fix 1: They Didn't Verify Their Email
+Follow the steps in the [Manually Verify a Client Account](https://github.com/launchsquadpr/lsippublic/wiki/%5BAdmin%5D-Manually-Verify-a-Client-Account) page and check to see if that's the issue.
+
+## Possible Fix 2: They Don't Have the Proper Client Email Format
+1. Open up Firebase and go to path `teams/[Team Name]/clientEmail`
+2. Find the email of the client that is unable to access (you usually have to talk to the LaunchSquad team to get that)
+3. Check to see if their email matches the format of `clientEmail` within Firebase. Sometimes you'll get a situation where the client has shared the LS/IP link with someone in their organization without telling anyone, and that person they shared with has a different email format for some reason.
+4. If they ***do*** have a different email format and the team has confirmed this person should have access, go to the Authentication section of Firebase (from your left sidebar) and search for their email.
+5. Delete their existing account from the Authentication section in Firebase
+6. Follow the steps in the [Create a Custom Client Account Page](https://github.com/launchsquadpr/lsippublic/wiki/%5BAdmin%5D-Create-a-Custom-Client-Account)
