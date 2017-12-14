@@ -7,6 +7,7 @@
 - [`[A Few Days Before Kickoff Meeting]` LS/IP Initial Setup](#lsip-initial-setup)
 - [`[At Kickoff Or Initial Meetings]` Intro To Client + Ask for Google Analytics](#intro-to-client--ask-for-google-analytics)
 - [`[After 1 - 2 Weeks of Coverage]` Client Handoff Meeting](#client-handoff-meeting)
+- [`[Ongoing]` Reporting with the LS/IP](#reporting-with-the-lsip)
 
 ---
 
@@ -50,3 +51,7 @@ We **do not** want to just send them a link in an email and that's it. It's impo
 
 On the day of the scheduled meeting, send them the [LS/IP Client Handoff Guide](https://docs.google.com/presentation/d/1i742Q5Lh4v6MM0Oz4iC0EjZ4x2wvmx3Rv_CNP8uekOc/edit#slide=id.g2c7961cf6e_0_2) before the call.
 
+# Reporting With the LS/IP
+**`Timing`:** Ongoing basis
+
+Check out the feature guides for [Coverage Reports](https://github.com/launchsquadpr/lsippublic/wiki/%5BFeature%5D-Coverage-Reports) and Exporting Data (ADD LINK) to learn how to best utilize the LS/IP for report generation and analysis.
