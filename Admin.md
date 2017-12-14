@@ -4,6 +4,7 @@ This section is for LS/IP Admins only.
 - [Add / Edit Competitors](https://github.com/launchsquadpr/lsippublic/wiki/%5BAdmin%5D-Add---Edit-Competitors)
 - [Add New Team to the LS/IP](https://github.com/launchsquadpr/lsippublic/wiki/%5BAdmin%5D-Add-New-Team-to-LS-IP)
 - [Add or Remove Custom Questions](https://github.com/launchsquadpr/lsippublic/wiki/%5BAdmin%5D-Add-or-Remove-Custom-Questions)
+- [Common Bugs and Errors](https://github.com/launchsquadpr/lsippublic/wiki/%5BAdmin%5D-Common-Bugs-and-Errors)
 - [Computer Setup](https://github.com/launchsquadpr/lsippublic/wiki/%5BAdmin%5D-Computer-Setup)
 - [Create a Custom Client Account](https://github.com/launchsquadpr/lsippublic/wiki/%5BAdmin%5D-Create-a-Custom-Client-Account)
 - [Emails To Send to Teams](https://github.com/launchsquadpr/lsippublic/wiki/%5BAdmin%5D-Emails-To-Send-to-Teams#team-is-now-setup-on-the-lsip)
