@@ -3,7 +3,7 @@ Here are the most common bugs I've run into with the LS/IP that are fixable-ish 
 ### Common Bugs and Errors
 - [The LS/IP Won't Load for a LaunchSquad Person](#the-lsip-wont-load-for-a-launchsquad-person)
 - [The LS/IP Won't Load for a Client](#the-lsip-wont-load-for-a-client)
-- The LS/IP Won't Load for Anyone
+- [The LS/IP Won't Load for Anyone](#the-lsip-wont-load-for-anyone)
 - An Article is Showing as Super Old in the All Time Coverage Timeline Charts
 - Google News Sweep Won't Work
 - Some Articles For a Specific Team Won't Submit
@@ -52,3 +52,14 @@ Follow the steps in the [Manually Verify a Client Account](https://github.com/la
 4. If they ***do*** have a different email format and the team has confirmed this person should have access, go to the Authentication section of Firebase (from your left sidebar) and search for their email.
 5. Delete their existing account from the Authentication section in Firebase
 6. Follow the steps in the [Create a Custom Client Account Page](https://github.com/launchsquadpr/lsippublic/wiki/%5BAdmin%5D-Create-a-Custom-Client-Account)
+
+# The LS/IP Won't Load for Anyone
+The LS/IP has gone down a few times due to outages in the two main services we use: Heroku and Firebase.
+
+If the LS/IP isn't loading for *anyone*, you should check out:
+- [Heroku Status Page](https://status.heroku.com/) and [Firebase Status Page](https://status.firebase.google.com/) to see if there's a reported outage
+- You should also search for "Heroku" and "Firebase" on Twitter to see if anyone else is tweeting about issues in that moment. I've found that Twitter usually has reports sooner than it officially appears on their status pages
+
+If there is a reported outage on either of those platforms, there's nothing you can actually do to fix it or bring the LS/IP back faster, but it is good to know what's going on and to let people know what's up.
+
+Both Heroku and Firebase are major services used by a ton of large scale applications, so I've never seen them go down for too long. The longest the LS/IP has ever been out is like 20 minutes when Heroku was experiencing some issues, so just let teams know it should come back soon as you keep refreshing the status pages and the LS/IP to see if it's working again.
