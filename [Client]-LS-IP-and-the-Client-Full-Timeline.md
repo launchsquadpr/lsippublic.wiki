@@ -1,9 +1,12 @@
 ### Timeline Overview
+*Note that this timeline shifts if your very first project with a client is a launch. The LS/IP should be setup for the client **before** launch. It doesn't matter if you share it with them before launch, but you should be able to enter coverage into it.* 
+
+*If you track all the launch coverage in a spreadsheet and try to import into the LS/IP later you'll lose social shares and qualitative data as well as not have access to the reporting features which would make an end of day launch report much easier. If you know a new client launch is coming up, reach out to Adam a couple days beforehand to get setup*
+
 - [`[Before Signing Client]` LS/IP New Biz Materials](#lsip-new-biz-materials)
 - [`[A Few Days Before Kickoff Meeting]` LS/IP Initial Setup](#lsip-initial-setup)
 - [`[At Kickoff Or Initial Meetings]` Intro To Client + Ask for Google Analytics](#intro-to-client--ask-for-google-analytics)
-- [After 1 - 2 Weeks of Coverage] Client Handoff Meeting
-- [Ongoing] Reporting With the LS/IP
+- [`[After 1 - 2 Weeks of Coverage]` Client Handoff Meeting](#client-handoff-meeting)
 
 ---
 
@@ -35,3 +38,15 @@ Visit the [Getting Google Analytics Access From the Client](https://github.com/l
 > - An integrated human-review layer to avoid inaccurate results from automated data collection
 >
 > The LS/IP measures results across earned, owned and paid media and combines into one easy-to-use online dashboard you would have access to. The platform enables us to more deeply understand which strategies are driving the most impactful results and ultimately use that data to evolve this program over time based on what’s most effective.
+
+# Client Handoff Meeting
+**`Timing`:** After 1 - 2 Weeks of Coverage
+
+Some clients are super eager and want to get access as soon as you set it up. That's generally fine, but *ideal* scenario is to at least have some coverage in there first so that their initial impression of the platform isn't them seeing a bunch of empty dashboards and 0's everywhere.
+
+When we do decide to grant access to the client, it should be done via a call or screenshare with Adam present. This can be done during one of the team's weekly calls if you'd like, would just need to carve out 10-15 minutes for the handoff. 
+
+We **do not** want to just send them a link in an email and that's it. It's important that we're there to help answer any questions live and provide context for what and why we measure certain metrics.
+
+On the day of the scheduled meeting, send them the [LS/IP Client Handoff Guide](https://docs.google.com/presentation/d/1i742Q5Lh4v6MM0Oz4iC0EjZ4x2wvmx3Rv_CNP8uekOc/edit#slide=id.g2c7961cf6e_0_2) before the call.
+
