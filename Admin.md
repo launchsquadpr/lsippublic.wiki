@@ -1,4 +1,4 @@
-This section is for LS/IP Admins only.
+*[Home](https://github.com/launchsquadpr/lsippublic/wiki/) > [Admin](https://github.com/launchsquadpr/lsippublic/wiki/Admin)*
 
 ### Admin Guides:
 - [Add / Edit Competitors](https://github.com/launchsquadpr/lsippublic/wiki/%5BAdmin%5D-Add---Edit-Competitors)
