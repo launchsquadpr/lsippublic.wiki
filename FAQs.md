@@ -25,12 +25,15 @@ You do not need to create a username or password to access the LS/IP. It uses Go
 5. That's it you're all set. You can edit your teams at any point in the future as well.
 
 # What The LS/IP Can & Can't Do
+This is mean to serve as a super quick high level overview of the LS/IP's core feature. Main point with this is to make sure we're not accidentally over-promising certain features to clients.
+
 ## Can
-- Coverage tracking
-- Google news scraping
-- Exports
-- Social tracking
-- Google Analytics integration
+- **Media Monitoring + Coverage Tracking:** We can say it can track across online news, print, broadcast, podcasts, syndications, etc. But that's because LaunchSquad people are able to search across those places and add it into the LS/IP
+- **Competitor Tracking:** We're able to track competitor coverage and social shares. This process is not fully automated however so just be a little hesitant if agreeing to big competitors. The LS/IP can handle it from a scale perspective (like it wouldn't overload a database or anything), but it would require a bigger lift by the AC.
+- **Reporting + Exporting Coverage:** Clients can get data out of the LS/IP however they want. We enable exports to Excel and Google Sheets. There's also automated PDF + Email reports built in.
+- **Social Tracking:** We monitor social shares for all coverage through the LS/IP, but it's **not a social monitoring platform**. Meaning we don't monitor social platforms for mentions of the client's name or finding top influencers or stuff like that.
+- **Google Analytics Integration:** We can integrate with the client's Google Analytics to track referral traffic back to their site coming from PR coverage. TrendKite, Meltwater, and AirPR all also have this feature.
+- **Client Access:** Clients can access the LS/IP online whenever they want and everything is updated in real-time once the LaunchSquad team adds coverage. We don't charge for access to the base LS/IP tracking and they can have as many client accounts as they want.
 
 ## Can't
 - Fully automated news tracking
