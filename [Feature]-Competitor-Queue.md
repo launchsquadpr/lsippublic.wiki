@@ -28,3 +28,14 @@ From there you can click `Remove` or `Save` buttons.
 Sometimes you'll notice that the numbers between buttons are different (e.g. `Remove (5)` and `Save (3)`). This is because you're only able to Save articles that have a publication tier assigned already, but you can remove any.
 
 Selecting articles without a tier assigned and then clicking Save will leave those un-assigned tier articles in the queue until they have a publication tier.
+
+# Edit Multiple At Once
+This feature allows you to change the metrics of multiple articles in your queue at once. For example, you could assign all selected article to Secondary Tier, or you could bulk change a Custom Metric.
+
+To change the metric of multiple articles at once:
+
+1. Select the checkboxes for all articles you want to edit
+2. Make a change to the metric you want (publication tier or a custom metric) by selecting an answer from the dropdown menu
+3. A pink checks icon will appear by the dropdown selector you just changed. Click that button to change the metric for all selected articles
+
+![Edit multiple at once](https://cl.ly/0h0G393z1D07/Screen%20Recording%202017-12-15%20at%2003.33%20PM.gif)
