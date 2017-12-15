@@ -1,3 +1,5 @@
+*[Home](https://github.com/launchsquadpr/lsippublic/wiki/) > [Team Guides](https://github.com/launchsquadpr/lsippublic/wiki/Team-Guides) > [How To Add a New Custom Metric](https://github.com/launchsquadpr/lsippublic/wiki/%5BTeam%5D-How-To-Add-a-New-Custom-Metric)*
+
 This page is for when your team is already setup on the LS/IP, and you want to add additional custom metrics to track. This will work if you have no current custom metrics or if you have existing ones; there's no limit to the number of custom metrics you can track.
 
 1. Create a new email
