@@ -1,3 +1,5 @@
+*[Home](https://github.com/launchsquadpr/lsippublic/wiki/) > [Client Guides](https://github.com/launchsquadpr/lsippublic/wiki/Client-Guides) > [LS/IP and the Client Full Timeline](https://github.com/launchsquadpr/lsippublic/wiki/%5BClient%5D-LS-IP-and-the-Client-Full-Timeline)*
+
 ### Timeline Overview
 *Note that this timeline shifts if your very first project with a client is a launch. The LS/IP should be setup for the client **before** launch. It doesn't matter if you share access or tell them about it before then, but  it should be setup so you can enter coverage into it.* 
 
