@@ -1,3 +1,5 @@
+*[Home](https://github.com/launchsquadpr/lsippublic/wiki/) > [Feature Guides](https://github.com/launchsquadpr/lsippublic/wiki/Feature-Guides) > [Coverage Reports](https://github.com/launchsquadpr/lsippublic/wiki/%5BFeature%5D-Coverage-Reports)*
+
 ### Table of Contents:
 - **[Selecting Coverage Highlights](#selecting-coverage-highlights)**
   - [What Are Highlights?](#what-are-highlights)
