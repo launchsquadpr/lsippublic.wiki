@@ -1,3 +1,5 @@
+*[Home](https://github.com/launchsquadpr/lsippublic/wiki/) > [Client Guides](https://github.com/launchsquadpr/lsippublic/wiki/Client-Guides)*
+
 All guides in this section are designed for general client talking points, information that can be copy/pasted into emails, or downloadable guides. **You should not direct clients directly to this wiki page or any links within.**
 
 The main page you'll want to look at for any interactions with the client is the timeline linked below. It walks through each step of client + LS/IP relations all the way from the initial new biz pitch to actually handing off access to them.
