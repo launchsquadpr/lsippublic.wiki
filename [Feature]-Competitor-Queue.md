@@ -6,7 +6,7 @@ Skip to 2:07 of [this video](https://firebasestorage.googleapis.com/v0/b/impact-
 - [Google News Sweep](#google-news-sweep)
 - [Assigning Tiers](#assigning-tiers)
 - [Save/Delete Multiple at Once](#savedelete-multiple-at-once)
-- Edit Multiple at Once
+- [Edit Multiple at Once](#edit-multiple-at-once)
 
 ---
 
