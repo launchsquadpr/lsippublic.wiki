@@ -21,3 +21,10 @@ So whatever tiers you assign to publications when going through your competitor 
 You can assign the same tier to multiple articles at once by following the steps in the [Edit Multiple at Once](#edit-multiple-at-once) section below.
 
 # Save/Delete Multiple At Once
+Use the pink checkboxes on the left of the articles to select which articles you'd like to take action on.
+
+From there you can click `Remove` or `Save` buttons.
+
+Sometimes you'll notice that the numbers between buttons are different (e.g. `Remove (5)` and `Save (3)`). This is because you're only able to Save articles that have a publication tier assigned already, but you can remove any.
+
+Selecting articles without a tier assigned and then clicking Save will leave those un-assigned tier articles in the queue until they have a publication tier.
