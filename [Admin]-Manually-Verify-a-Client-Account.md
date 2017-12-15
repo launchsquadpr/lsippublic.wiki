@@ -1,3 +1,5 @@
+*[Home](https://github.com/launchsquadpr/lsippublic/wiki/) > [Admin](https://github.com/launchsquadpr/lsippublic/wiki/Admin) > [Manually Verify a Client Account](https://github.com/launchsquadpr/lsippublic/wiki/%5BAdmin%5D-Manually-Verify-a-Client-Account)*
+
 This process is for when a client is saying that they can't log in, they haven't received a verification email, or all they see is a blank white page when they try to access the LS/IP.
 
 This all typically happens because they haven't properly clicked on the verification link in the original email for some reason. In this instance we'll just manually verify their account for them.
