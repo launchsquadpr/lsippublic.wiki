@@ -69,7 +69,11 @@ While not always the case, we sometimes see older Google Analytics coverag have 
 ---
 
 # What Types of Coverage Can We Add?
-Stuff
+**Submit > Article:** Submit standard online coverage
+
+**Submit > Byline:** Submit standard online bylines
+
+**Submit > Other:** From here you can add Broadcast, Press Releases, Print, Syndications, and Podcasts.
 
 ---
 
