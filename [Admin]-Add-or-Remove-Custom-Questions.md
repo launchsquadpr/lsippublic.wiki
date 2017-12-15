@@ -1,3 +1,5 @@
+*[Home](https://github.com/launchsquadpr/lsippublic/wiki/) > [Admin](https://github.com/launchsquadpr/lsippublic/wiki/Admin) > [Add or Remove Custom Questions](https://github.com/launchsquadpr/lsippublic/wiki/%5BAdmin%5D-Add-or-Remove-Custom-Questions)*
+
 This is for when you've already added a team to the LS/IP and they now want to add an additional custom question/metric or permanently remove one of their existing ones because it's no longer needed.
 
 - [Adding a New Custom Question](#adding-a-new-custom-question)
