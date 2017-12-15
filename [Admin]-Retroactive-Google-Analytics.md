@@ -1,3 +1,5 @@
+*[Home](https://github.com/launchsquadpr/lsippublic/wiki/) > [Admin](https://github.com/launchsquadpr/lsippublic/wiki/Admin) > [Retroactive Google Analytics](https://github.com/launchsquadpr/lsippublic/wiki/%5BAdmin%5D-Retroactive-Google-Analytics)*
+
 This is for when you've already added a team to the LS/IP, but they've finally gotten Google Analytics access from the client. You should confirm with the client that Google Analytics access has been granted to both `aseverance@launcshsquad.com` *AND* `jharrington@launchsquad.com`.
 
 # Web Setup
