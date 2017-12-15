@@ -1,3 +1,5 @@
+*[Home](https://github.com/launchsquadpr/lsippublic/wiki/) > [Admin](https://github.com/launchsquadpr/lsippublic/wiki/Admin) > [Add / Edit Competitors](https://github.com/launchsquadpr/lsippublic/wiki/%5BAdmin%5D-Add---Edit-Competitors)*
+
 # Overview
 1. Go to the [Add / Edit Competitors Form](http://localhost:3000/#/admin/addCompetitors) on the LS/IP
 2. Open the [Competitor Onboarding Responses Google Sheet](https://docs.google.com/a/launchsquad.com/spreadsheets/d/1SNcNRZ_YuQfPWBGIRNprtAGlWZy-dvaOLUzSyM7M28U/edit?usp=forms_web_b#gid=862039376)
