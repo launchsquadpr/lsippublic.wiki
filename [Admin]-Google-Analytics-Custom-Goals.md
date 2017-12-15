@@ -1,3 +1,5 @@
+*[Home](https://github.com/launchsquadpr/lsippublic/wiki/) > [Admin](https://github.com/launchsquadpr/lsippublic/wiki/Admin) > [Google Analytics Custom Goals](https://github.com/launchsquadpr/lsippublic/wiki/%5BAdmin%5D-Google-Analytics-Custom-Goals)*
+
 When you add a new team's Google Analytics it is always good to check out which goals they have setup in their Google Analytics account and add those in. This whole process should only be done *after* you've already set them up with regular GA access. Meaning `teams/[Team Name]/googleAnalytics/hasGa` is set to `true` in Firebase.
 
 However, it should be done ***before*** you do the Retroactive GA step.
