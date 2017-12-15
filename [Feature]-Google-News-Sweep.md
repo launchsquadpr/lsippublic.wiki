@@ -1,0 +1,1 @@
+*[Home](https://github.com/launchsquadpr/lsippublic/wiki/) > [Feature Guides](https://github.com/launchsquadpr/lsippublic/wiki/Feature-Guides) > [Google News Sweep](https://github.com/launchsquadpr/lsippublic/wiki/%5BFeature%5D-Competitor-Queue)*
