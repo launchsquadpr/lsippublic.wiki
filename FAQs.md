@@ -12,6 +12,7 @@
   - [Unique Monthly Visitors (UMV)](#unique-monthly-visitors-umv)
   - [Custom Metrics](#custom-metrics)
 - [Why Do We Use Median Instead of Average?](#why-do-we-use-median-instead-of-average)
+- [How do I see the influencers sharing my team's coverage?](#how-do-i-see-the-influencers-sharing-my-teams-coverage)
 
 ---
 
@@ -129,3 +130,12 @@ Common Custom Metric are "Driven vs. Organic", "Publication Type", "Client Conta
 Both median and average/mean are designed to help give insight into the "central tendency" of a dataset. Mean works well when the dataset has a large sample size and few if any outliers. However, that is very rarely the case for coverage within the LS/IP which sees an uneven distribution of social shares rather than following a more bell curve pattern.
 
 For situations like that, the median is the better measure of what's *actually* the central tendency of a dataset and gives teams a more accurate understanding of what level of shares, sessions, etc. to expect.
+
+---
+
+# How do I see the influencers sharing my team's coverage?
+The LS/IP can track social shares for each piece of coverage, but it doesn't have a way of knowing how important the people sharing it are. 
+
+However, whenever you click on an article and go to the Social tab of the dialog, you're able to click on any of the platforms to open the shares for that platform in a new tab. From there you can manually scan through and see if any influencers or large accounts shared your coverage.
+
+![clicking on social shares](https://cl.ly/1O3i1O410o3H/Screen%20Recording%202017-12-15%20at%2010.01%20AM.gif)
