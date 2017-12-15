@@ -1,3 +1,5 @@
+*[Home](https://github.com/launchsquadpr/lsippublic/wiki/) > [Admin](https://github.com/launchsquadpr/lsippublic/wiki/Admin) > [Computer Setup](https://github.com/launchsquadpr/lsippublic/wiki/%5BAdmin%5D-Computer-Setup)*
+
 ### Table of Contents:
 - [Command Line Tools](#command-line-tools)
 - [Node.js](#nodejs)
