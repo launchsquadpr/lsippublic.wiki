@@ -1,3 +1,5 @@
+*[Home](https://github.com/launchsquadpr/lsippublic/wiki/) > [Admin](https://github.com/launchsquadpr/lsippublic/wiki/Admin) > [Import Team Coverage](https://github.com/launchsquadpr/lsippublic/wiki/%5BAdmin%5D-Import-Team-Coverage)*
+
 Importing coverage is super annoying to do, but hopefully I've gotten most existing teams on the platform already and most going forward should be new teams without existing coverage trackers.
 
 This is also why I'm so insistent on getting teams onboarded *before* their launch so that way we're not importing their coverage afterwards. If a team has old coverage from a client's other agency they want imported feel free to recommend against it since it wouldn't have full qualitative or social data anyways so what's really gained by having in it there for all the extra work and headache on your side.
