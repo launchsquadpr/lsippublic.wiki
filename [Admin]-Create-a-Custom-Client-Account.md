@@ -1,3 +1,5 @@
+*[Home](https://github.com/launchsquadpr/lsippublic/wiki/) > [Admin](https://github.com/launchsquadpr/lsippublic/wiki/Admin) > [Create a Custom Client Account](https://github.com/launchsquadpr/lsippublic/wiki/%5BAdmin%5D-Create-a-Custom-Client-Account)*
+
 This process is for when a team needs to give access to multiple people that don't have the same email format as what their client's set email format is. To check a team's set client email go to Firebase path `teams/[Team Key]/clientEmail`.
 
 For example, Corvil's client email format is `@corvil.com`, but they also want to give access to John Doe from their UK office whose email ends in `@corviluk.com`. Here's how you'd create an account for John Doe.
