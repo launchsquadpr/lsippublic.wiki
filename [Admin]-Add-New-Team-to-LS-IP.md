@@ -1,3 +1,5 @@
+*[Home](https://github.com/launchsquadpr/lsippublic/wiki/) > [Admin](https://github.com/launchsquadpr/lsippublic/wiki/Admin) > [Add New Team to LS/IP](https://github.com/launchsquadpr/lsippublic/wiki/%5BAdmin%5D-Add-New-Team-to-LS-IP)*
+
 The three main parts of adding a new team to the LS/IP are:
 
 1. [Enter data from spreadsheet responses](#enter-data-from-spreadsheet-responses)
