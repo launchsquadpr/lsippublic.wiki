@@ -36,12 +36,10 @@ This is mean to serve as a super quick high level overview of the LS/IP's core f
 - **Client Access:** Clients can access the LS/IP online whenever they want and everything is updated in real-time once the LaunchSquad team adds coverage. We don't charge for access to the base LS/IP tracking and they can have as many client accounts as they want.
 
 ## Can't
-- Fully automated news tracking
-- Shareable web reports
-- Social monitoring
-- Social followers
-- Views for a piece of coverage
-
+- **Fully Automated News Tracking:** We can scrape Google News, but it's a LaunchSquad person triggering and monitoring it. It's by design that the LS/IP isn't fully automated, we push the human-review layer component of it when talking with clients.
+- **Shareable Web Reports:** The LS/IP can generate reports to PDF or Email, but it can't create a live report that lives on the web and clients can access with a single URL. Clients can still access the LS/IP and dashboards themselves though.
+- **Social Monitoring:** Same explanation as above. We track social *shares* of coverage, but we're not monitoring the platforms themselves like platforms like Sprout Social do.
+- **Views / Impressions For a Piece of Coverage:** Teams can add in Unique Monthly Visitor data for each piece of coverage via our Amazon Alexa subscription, but we (and no other platform that isn't making something up) cannot track "views/reach/impressions" on a single piece of coverage.
 
 # How does the LS/IP compare to other tracking services (e.g. Trendkite, MeltWater, AirPR)?
 
