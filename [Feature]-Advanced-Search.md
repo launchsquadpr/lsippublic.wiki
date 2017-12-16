@@ -19,4 +19,4 @@ If you need to search in a different field or you'd like to *combine* filters (e
 - Whatever articles you select the checkboxes for in Advanced Search keep those selections once you leave it. I like to use advanced search to quickly filter to the coverage I want, Select All on the checkboxes, and then export that coverage to Google Sheet
 - Press the purple target button to un-toggle advanced search and see all coverage again.
 
-![Advanced Search](https://firebasestorage.googleapis.com/v0/b/impact-3dbf6.appspot.com/o/announcements%2F20170714_coverageTable%2FadvancedSearch.gif?alt=media&token=b2596b37-3495-49ab-9d2c-3d22fe7b2850)
+![Advanced Search](https://cl.ly/240U3Z0P3247/Screen%20Recording%202017-12-15%20at%2004.00%20PM.gif)
