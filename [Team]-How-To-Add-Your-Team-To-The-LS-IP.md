@@ -101,7 +101,7 @@ Otherwise follow in the instructions below to get your team's tracker cleaned an
 # Submit
 Once all the above steps are complete go to the [LS/IP Onboarding Form](https://docs.google.com/a/launchsquad.com/forms/d/e/1FAIpQLSfkgyyEn2-9M-DwwtteIZy38t08ssByIcJvcrgmKCCENdciIQ/viewform) and submit the information.
 
-Once you've submitted the information through the form, message Adam to let him know it's been completed.
+Once you've submitted the information through the form, email Adam— with the team you are submitting CCed— to let him know it's been completed.
 
 # Next Steps
 Adam now has everything needed to add your team to the LS/IP and it typically takes 1-2 days turnaround to get them setup and ready to go.
