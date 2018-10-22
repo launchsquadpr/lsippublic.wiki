@@ -24,22 +24,7 @@ If you have any questions during the process please reach out to [Adam Severance
 ![](https://s3-us-west-2.amazonaws.com/notion-static/orOWhbGOTlisIseiaI9P_Untitled)
 
 ### Twitter
-- Go to [https://apps.twitter.com](https://apps.twitter.com) and sign-in with your personal Twitter account
-  - *This does not give the LS/IP or any apps you create read/write access to your personal Twitter*
-- Click the **Create New App** button in the top right
-- Use this information when filling it out:
-
-| Input | Info |
-| --- | --- |
-| Name | Can be whatever you want. I typically make it something like `teamName_LS` (e.g. `americanGiant_LS`) |
-| Description | Also doesn't matter. I usually put "Tracking social shares" |
-| Website | Copy/paste the client's website URL. Make sure it includes the `http://` part in the beginning or it will give you an error |
-| Callback URL | Leave that part blank
-
-- Check the "Yes, I agree" button and click **Create Your Twitter Application**
-- Once it's been created, click on the "Keys and Access Tokens" tab
-- Grab the `Consumer Key (API Key)` and `Consumer Secret (API Secret)`. Make sure to note which is the key and which is the secret in whatever doc you're storing info in until submitting.
-![](https://s3-us-west-2.amazonaws.com/notion-static/nqo52qKqSy0hiV5vk3Nv_Untitled)
+- Slack Adam Severance and request two Twitter APIs. Continue with the rest of info collection and he will pull these for you.
 
 # Decide on Publication Tiers
 - Teams usually stress about this too much. **It should be really easy and take under <5 minutes**
