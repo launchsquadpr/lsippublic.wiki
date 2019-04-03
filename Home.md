@@ -22,5 +22,5 @@ Check out the sidebar or table below to navigate to the pages and areas you need
 If you have any questions, please feel free to reach out to the LS/IP contact in your office:
 
 - **Boston**: Adam Severance ([aseverance@launchsquad.com](mailto:aseverance@launchsquad.com))
-- **New York**: Sarah Borton ([sborton@launchsquad.com](mailto:sborton@launchsquad.com)) & Julia Queller ([jqueller@launchsquad.com](mailto:jqueller@launchsquad.com))
-- **San Francisco**: Amanda Molaro ([amolaro@launchsquad.com](mailto:amolaro@launchsquad.com)) & Dana Jacobs ([djacobs@launchsquad.com](mailto:djacobs@launchsquad.com))
+- **New York**: Aaron Goldberg ([agoldberg@launchsquad.com](mailto:sborton@launchsquad.com)) 
+- **San Francisco**: Dana Jacobs ([djacobs@launchsquad.com](mailto:djacobs@launchsquad.com))
