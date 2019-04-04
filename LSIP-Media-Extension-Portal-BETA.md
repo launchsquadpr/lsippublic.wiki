@@ -5,9 +5,12 @@
 <p align="center">The LSIP Media Extension Portal helps you source media insight from the people who understand it best— the Squad. This dashboard is still in beta while we figure out the features you all love the most, so it's a bit slow and clunky. Some notes on usage:
 </p>
 
-1. Before using, make a personal copy so you're not stepping on other's toes
-2. The dropdown lists sometimes need a minute to load, it may need a second!  
-3. Tell us what you think! There's a short survey linked in the sheet. 
+
+**1. Before using, make a personal copy so you're not stepping on other people's toes**
+
+**2. The dropdown lists sometimes need a minute to load, so we appreciate your patience!**
+ 
+**3. Tell us what you think! We're figuring out whether this is something we build into the IP. There's a short survey linked in the sheet.** :pray: 
 
 
 <p align="center">
