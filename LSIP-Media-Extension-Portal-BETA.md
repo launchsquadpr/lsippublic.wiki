@@ -8,6 +8,6 @@ The LSIP Media Extension Portal helps you source insight on media targets from f
 
 
 <p align="center">
-<strong><a href="https://docs.google.com/spreadsheets/d/1_Z6KjrjcRN-tDieNzFhVm6WVNgJdNFBElhV3w1gYbmk/edit#gid=1289964360" target="_blank">Access the port here</a></strong>
+<strong><a href="https://docs.google.com/spreadsheets/d/1_Z6KjrjcRN-tDieNzFhVm6WVNgJdNFBElhV3w1gYbmk/edit#gid=1289964360" target="_blank">Access the portal here</a></strong>
 </p>
 
