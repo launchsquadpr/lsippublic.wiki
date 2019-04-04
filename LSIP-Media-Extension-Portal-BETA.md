@@ -2,8 +2,6 @@
 
                                       
 
-                                ### LSIP Media Extension Portal BETA
-
 <p align="center">The LSIP Media Extension Portal helps you source reporter insight from the people who understand media best— the Squad. 
 </p>
 
