@@ -10,7 +10,7 @@ Use this tool to vet targets, understand which teams at LS have experience with 
 </p>
 
 <font size="60">
-<p align="center", font-size=1rem>
+<p align="center">
 <strong><a href="https://docs.google.com/spreadsheets/d/1_Z6KjrjcRN-tDieNzFhVm6WVNgJdNFBElhV3w1gYbmk/edit#gid=1289964360" target="_blank">HERE</a></strong>
 </p>
 </font>
