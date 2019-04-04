@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-Use this tool to vet targets, understand which teams at LS have experience with a given publication or reporter, or look deeper into your client's industry to see the types of coverage teams have landed. 
+Use this tool to vet targets, understand which teams at LS have experience with a given publication or reporter, or look deeper into your client's industry to see the types of coverage other teams have landed. 
 </p>
 
 
