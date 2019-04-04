@@ -4,7 +4,8 @@
 
                                 ### LSIP Media Extension Portal BETA
 
-The LSIP Media Extension Portal helps you source insight on media targets from fellow Launchsquaders. Every reporter is different and the best tool for landing your story is the advice of your peers.
+<p align="center">The LSIP Media Extension Portal helps you source insight on media targets from fellow Launchsquaders. Every reporter is different and the best tool for landing your story is the advice of your peers.
+</p>
 
 
 <p align="center">
