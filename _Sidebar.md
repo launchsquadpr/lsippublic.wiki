@@ -5,3 +5,5 @@
 - [New Biz](https://github.com/launchsquadpr/lsippublic/wiki/New-Biz)
 - [FAQs](https://github.com/launchsquadpr/lsippublic/wiki/FAQs)
 - [Admin](https://github.com/launchsquadpr/lsippublic/wiki/Admin)
+- [The LSIP Media Extension Portal!!](https://github.com/launchsquadpr/lsippublic/wiki/LSIP-Media-Extension-Portal-BETA)
+
