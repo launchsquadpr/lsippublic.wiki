@@ -6,7 +6,7 @@
 </p>
 
 
-**1. Before using, make a personal copy so you're not stepping on other people's toes**
+**1. Before using,******** make a personal copy******* so you're not stepping on other people's toes**
 
 **2. The dropdown lists sometimes need a minute to load, so we appreciate your patience!**
  
