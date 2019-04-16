@@ -14,7 +14,7 @@ Here's a basic template of what to hit on when asking for Google Analytics acces
 > - Are the visitors who engage converting to a lead/sale/customer/signup?
 > - How do visitors from one publication compare to another? Are visitors coming from CNET more engaged than readers coming from The Verge?
 >
-> To get this integration setup, we'd need **read-only** access granted to `jharrington@launchsquad.com` and `lsipadmin@launchsquad.com` for whichever View within your Google Analytics property you'd like to track (this form was updated 4/2019: yes we still require jharrington@launcshquad.com to be granted access). You can find Google's documentation on adding new users to Google Analytics [here](https://support.google.com/analytics/answer/1009702?hl=en).
+> To get this integration setup, we'd need **read-only** access granted to `jharrington@launchsquad.com` and `lsipadmin@launchsquad.com` for whichever View within your Google Analytics property you'd like to track. You can find Google's documentation on adding new users to Google Analytics [here](https://support.google.com/analytics/answer/1009702?hl=en).
 >
 > With this feature, we would only ever be accessing referral traffic directly through [Google Analytic's Official API](https://developers.google.com/analytics/devguides/reporting/core/v4/), we would not be able to edit or overwrite any existing parts of your setup, and all information will be kept fully confidential. Additionally, we never track or store any information around overall site traffic or sales volume.
 >
