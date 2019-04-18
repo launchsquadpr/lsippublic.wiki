@@ -24,7 +24,7 @@ If you have any questions during the process please reach out to [Adam Severance
 ![](https://s3-us-west-2.amazonaws.com/notion-static/orOWhbGOTlisIseiaI9P_Untitled)
 
 ### Twitter
-- Slack Adam Severance and request two Twitter APIs. Continue with the rest of info collection and he will pull these for you.
+- We have these covered! - Adam & Aaron
 
 # Decide on Publication Tiers
 - Teams usually stress about this too much. **It should be really easy and take under <5 minutes**
