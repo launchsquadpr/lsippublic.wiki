@@ -24,7 +24,7 @@ If you have any questions during the process please reach out to [Adam Severance
 ![](https://s3-us-west-2.amazonaws.com/notion-static/orOWhbGOTlisIseiaI9P_Untitled)
 
 ### Twitter
-- We have these covered! - Adam & Aaron
+- We have these covered! Just fill in any answer to those fields. - Adam & Aaron
 
 # Decide on Publication Tiers
 - Teams usually stress about this too much. **It should be really easy and take under <5 minutes**
