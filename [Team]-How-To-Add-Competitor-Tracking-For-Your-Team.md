@@ -35,7 +35,7 @@ There is currently space for 6 competitors within the form and this is by design
 This section is for if you've already submitted the LS/IP Competitor Tracking Onboarding Form above, but need to add an additional competitor to track at a later today.
 
 1. Create a new email
-2. **To:** aseverance@launchsquad.com
+2. **To:** aseverance@launchsquad.com or agoldberg@launchsquad.com
 3. **Subject:** LS/IP New Competitor. [Team Name] | [Competitor Name]
     - e.g. "LS/IP New Competitor. American Giant | Everlane"
 4. **Body:** Include the following information
