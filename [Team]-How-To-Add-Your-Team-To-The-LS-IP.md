@@ -4,7 +4,8 @@ If you're setting up a new team at LaunchSquad this entire process should take <
 
 When everything is complete you will submit it through [this Google Form](https://docs.google.com/a/launchsquad.com/forms/d/e/1FAIpQLSfkgyyEn2-9M-DwwtteIZy38t08ssByIcJvcrgmKCCENdciIQ/viewform). Most teams keep a running Google Doc as they go to hang on to info before submitting.
 
-If you have any questions during the process please reach out to [Adam Severance] mailto:aseverance@launchsquad.com).
+If you have any questions during the process please reach out to [Adam Severance] 
+(mailto:aseverance@launchsquad.com).
 
 ### Steps
 1. [Get API Keys](#get-api-keys)
