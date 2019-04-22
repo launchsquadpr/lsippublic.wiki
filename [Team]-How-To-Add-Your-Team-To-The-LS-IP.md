@@ -87,7 +87,7 @@ Otherwise follow in the instructions below to get your team's tracker cleaned an
 Once all the above steps are complete go to the [LS/IP Onboarding Form](https://docs.google.com/a/launchsquad.com/forms/d/e/1FAIpQLSfkgyyEn2-9M-DwwtteIZy38t08ssByIcJvcrgmKCCENdciIQ/viewform) and submit the information.
 
 # Next Steps
-Adam and Aaron now has everything needed to add your team to the LS/IP and it typically takes 1-2 days turnaround to get them setup and ready to go.
+Adam and Aaron now have everything needed to add your team to the LS/IP and it typically takes 1-2 days turnaround to get them setup and ready to go.
 
 In the meantime you can begin working on next steps to further improve your team's LS/IP use:
 - [Getting Google Analytics Access From the Client](https://github.com/launchsquadpr/lsippublic/wiki/%5BClient%5D-Getting-Google-Analytics-Access-From-the-Client)
