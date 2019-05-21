@@ -3,7 +3,7 @@
 This page is for when your team is already setup on the LS/IP, and you want to add additional custom metrics to track. This will work if you have no current custom metrics or if you have existing ones; there's no limit to the number of custom metrics you can track.
 
 Create a new email or Slack Aaron Goldberg with the following information
-    - Question Name (e.g. "Driven vs. Organic?", "Publication Type", "Key Message")
+    <p>- Question Name (e.g. "Driven vs. Organic?", "Publication Type", "Key Message")</p>
     - Track For Competitors? (should be marked as Yes or No. If set as Yes this custom metric will show up as an option for all future articles in your competitor queue)
     - Possible Answers (you will be able to add additional answers on your own later on but you should list out all answers you know about now)
 
