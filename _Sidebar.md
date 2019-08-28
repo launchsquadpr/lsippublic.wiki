@@ -6,4 +6,4 @@
 - [FAQs](https://github.com/launchsquadpr/lsippublic/wiki/FAQs)
 - [Admin](https://github.com/launchsquadpr/lsippublic/wiki/Admin)
 - [The LSIP Media Extension Portal!!](https://github.com/launchsquadpr/lsippublic/wiki/LSIP-Media-Extension-Portal-BETA)
-- [Beta](https://github.com/launchsquadpr/lsippublic/wiki/Team-Guides/Beta-Resources)
+- [Beta](https://github.com/launchsquadpr/lsippublic/wiki/Beta-Resources)
